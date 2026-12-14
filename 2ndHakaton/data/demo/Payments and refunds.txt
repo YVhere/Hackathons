@@ -1,0 +1,11 @@
+Refund timing
+After a return passes inspection, refunds reach the original payment method in 5 to 7 business days. The customer receives a confirmation email when the refund is issued. Bank processing times can vary.
+
+Discount codes
+Only one promotional code may be used per order. A discount code can be combined with a gift card. Apply the code at checkout before paying.
+
+Duplicate charges
+A second pending card charge may be a temporary authorization. If both charges settle, send support the two transaction dates and the order number. Never request a full card number.
+
+Business invoices
+To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch. Support can resend an existing invoice by email.

@@ -1,0 +1,20 @@
+[
+  ["The canvas is still soaked from our trip. Can it go in the box?", "Wet tents"],
+  ["I got these as a present. Does the sender get an email?", "Gift returns"],
+  ["I need a larger pair after a walk in the woods.", "Boot exchanges"],
+  ["The courier left nothing on my doorstep. Tracking says it's here.", "Missing parcels"],
+  ["My old flat is on the order. Can I reroute it?", "Changing an address"],
+  ["Part of my order is here and the rest isn't. Is there a second tracking number?", "Split shipments"],
+  ["The rod that holds up my shelter snapped in half.", "Broken tent poles"],
+  ["Can I get my rucksack fastener fixed for free?", "Backpack zippers"],
+  ["I see two identical payments for one purchase.", "Duplicate charges"],
+  ["How long does it take to get my money back?", "Refund timing"],
+  ["Can my partner and kids use my membership?", "Family membership"],
+  ["I will reach the shop after closing with the hired kit.", "Late rental returns"],
+  ["What is the WiFi password?", null],
+  ["Who won the world cup?", null],
+  ["How much does a new tent cost?", null],
+  ["Which boot color is in stock?", null],
+  ["Can I bring my dog into the store?", null],
+  ["What is the weather in London?", null]
+]

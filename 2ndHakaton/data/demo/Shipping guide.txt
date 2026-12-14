@@ -1,0 +1,11 @@
+Missing parcels
+If tracking says delivered but the parcel is missing, check with neighbors and the building reception. Wait 24 hours after the delivery scan before opening a missing parcel case. Provide the order number when reporting the loss.
+
+Changing an address
+A shipping address can be edited until the warehouse prints the shipping label. After that, contact the carrier to request a redirect. Support agents cannot reroute a dispatched order.
+
+Express delivery
+Express orders placed before noon on a weekday ship the same day. Later orders leave on the next business day. Express shipping is unavailable for oversized kayaks.
+
+Split shipments
+An order may arrive in separate boxes when items ship from different warehouses. Each box has a separate tracking link. Customers pay the shipping fee only once.

@@ -1,0 +1,2270 @@
+[
+  {
+    "query": "My trip was called off a day before rental pickup. What can I claim?",
+    "predicted": "Rental cancellations",
+    "summary": "Cancel a gear rental at least 48 hours before pickup for a full refund. Later cancellations receive half the rental fee as store credit.",
+    "review": true,
+    "draft": "Refund your gear rental. Refund the kit. Call the store.",
+    "top": [
+      [
+        "Rental cancellations",
+        0.52925
+      ],
+      [
+        "Rental collection",
+        0.52834
+      ],
+      [
+        "Late rental returns",
+        0.49622
+      ]
+    ]
+  },
+  {
+    "query": "What time is the deadline for bringing back hire equipment?",
+    "predicted": "Late rental returns",
+    "summary": "Rental equipment is due by 6 pm on the last booked day. A late return costs one extra day of rental per overdue day.",
+    "review": false,
+    "draft": "144  34",
+    "top": [
+      [
+        "Late rental returns",
+        0.58656
+      ],
+      [
+        "Repair turnaround",
+        0.49301
+      ],
+      [
+        "Rental collection",
+        0.48493
+      ]
+    ]
+  },
+  {
+    "query": "When do I get the security deposit back for my rental?",
+    "predicted": "Rental deposits",
+    "summary": "The hold is released after the equipment passes inspection. The cardholder must attend pickup.",
+    "review": true,
+    "draft": "When the equipment passes inspection",
+    "top": [
+      [
+        "Rental deposits",
+        0.52306
+      ],
+      [
+        "Late rental returns",
+        0.47129
+      ],
+      [
+        "Rental cancellations",
+        0.37728
+      ]
+    ]
+  },
+  {
+    "query": "I booked a rental online, how do I prove it's mine when collecting it?",
+    "predicted": "Rental collection",
+    "summary": "Bring a photo ID and the reservation email to collect rental equipment. Check the kit with a staff member before leaving.",
+    "review": true,
+    "draft": "Gather the equipment.",
+    "top": [
+      [
+        "Rental collection",
+        0.51374
+      ],
+      [
+        "Rental deposits",
+        0.47672
+      ],
+      [
+        "Rental cancellations",
+        0.37078
+      ]
+    ]
+  },
+  {
+    "query": "Is my refund going to my bank card or my store balance?",
+    "predicted": "Refund timing",
+    "summary": "The customer receives a confirmation email when the refund is issued. Bank processing times can vary.",
+    "review": true,
+    "draft": "store balance",
+    "top": [
+      [
+        "Refund timing",
+        0.45063
+      ],
+      [
+        "Gift returns",
+        0.40615
+      ],
+      [
+        "Rental deposits",
+        0.32091
+      ]
+    ]
+  },
+  {
+    "query": "Can I enter a discount after I've paid?",
+    "predicted": "Discount codes",
+    "summary": "A discount code can be combined with a gift card. Apply the code at checkout before paying.",
+    "review": true,
+    "draft": "Apply the coupon code.",
+    "top": [
+      [
+        "Discount codes",
+        0.48567
+      ],
+      [
+        "Birthday voucher",
+        0.35245
+      ],
+      [
+        "Gift returns",
+        0.27755
+      ]
+    ]
+  },
+  {
+    "query": "Why do I see a second pending payment for the same order?",
+    "predicted": "Duplicate charges",
+    "summary": "A second pending card charge may be a temporary authorization. If both charges settle, send support the two transaction dates and the order number.",
+    "review": false,
+    "draft": "a temporary authorization",
+    "top": [
+      [
+        "Duplicate charges",
+        0.70787
+      ],
+      [
+        "Split shipments",
+        0.34965
+      ],
+      [
+        "Missing parcels",
+        0.31295
+      ]
+    ]
+  },
+  {
+    "query": "Can you email me another copy of my business invoice?",
+    "predicted": "Business invoices",
+    "summary": "To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch.",
+    "review": false,
+    "draft": "Enter the business name and tax ID. Enter the invoice number.",
+    "top": [
+      [
+        "Business invoices",
+        0.6019
+      ],
+      [
+        "Changing an address",
+        0.26709
+      ],
+      [
+        "Missing parcels",
+        0.25347
+      ]
+    ]
+  },
+  {
+    "query": "Could you send only the broken section of a tent pole?",
+    "predicted": "Broken tent poles",
+    "summary": "For a snapped tent pole, send a photo of the break and the tent model number to the repair desk. A replacement pole section can be shipped separately.",
+    "review": false,
+    "draft": "No.",
+    "top": [
+      [
+        "Broken tent poles",
+        0.67957
+      ],
+      [
+        "Wet tents",
+        0.45928
+      ],
+      [
+        "Backpack zippers",
+        0.27608
+      ]
+    ]
+  },
+  {
+    "query": "Which photos should I include in a pack zipper warranty claim?",
+    "predicted": "Backpack zippers",
+    "summary": "Damage caused by overpacking is excluded. Send proof of purchase and a close-up photo of the zipper.",
+    "review": false,
+    "draft": "Photo of the zipper.",
+    "top": [
+      [
+        "Backpack zippers",
+        0.60307
+      ],
+      [
+        "Wet tents",
+        0.33828
+      ],
+      [
+        "Standard returns",
+        0.27815
+      ]
+    ]
+  },
+  {
+    "query": "Where can I apply for a sleeping pad patch?",
+    "predicted": "Sleeping pad leaks",
+    "summary": "Request a patch kit through the repair form. The first patch kit is free for each sleeping pad.",
+    "review": false,
+    "draft": "Locate the patch kit.",
+    "top": [
+      [
+        "Sleeping pad leaks",
+        0.67118
+      ],
+      [
+        "Wet tents",
+        0.21617
+      ],
+      [
+        "Boot exchanges",
+        0.20239
+      ]
+    ]
+  },
+  {
+    "query": "Can the workshop charge extra for repairs without telling me?",
+    "predicted": "Repair turnaround",
+    "summary": "Workshop repairs usually take 10 business days after the item arrives. The technician must obtain approval before charging for extra work.",
+    "review": false,
+    "draft": "Yes",
+    "top": [
+      [
+        "Repair turnaround",
+        0.55846
+      ],
+      [
+        "Rental collection",
+        0.31569
+      ],
+      [
+        "Late rental returns",
+        0.31525
+      ]
+    ]
+  },
+  {
+    "query": "Do I need to include the rain cover when returning a tent?",
+    "predicted": "Wet tents",
+    "summary": "Include all poles, stakes and the rainfly. If the tent leaked, attach photos of the leak to the return request.",
+    "review": false,
+    "draft": "No.",
+    "top": [
+      [
+        "Wet tents",
+        0.6771
+      ],
+      [
+        "Broken tent poles",
+        0.30019
+      ],
+      [
+        "Standard returns",
+        0.27355
+      ]
+    ]
+  },
+  {
+    "query": "Do I need to leave the swing tags on for standard returns?",
+    "predicted": "Standard returns",
+    "summary": "Include the order number and keep the original tags attached. The return window starts when the parcel arrives, even for preorders.",
+    "review": true,
+    "draft": "Upon delivery, the item is not returned.",
+    "top": [
+      [
+        "Standard returns",
+        0.48338
+      ],
+      [
+        "Gift returns",
+        0.27096
+      ],
+      [
+        "Late rental returns",
+        0.18029
+      ]
+    ]
+  },
+  {
+    "query": "I only tried on my boots at home and the size is wrong. How much time have I got?",
+    "predicted": "Boot exchanges",
+    "summary": "Hiking boots worn only indoors can be exchanged for another size within 14 days of delivery. Boots worn on an outdoor trail are ineligible for a size exchange.",
+    "review": false,
+    "draft": "14 days",
+    "top": [
+      [
+        "Boot exchanges",
+        0.5543
+      ],
+      [
+        "Standard returns",
+        0.28237
+      ],
+      [
+        "Rental cancellations",
+        0.20914
+      ]
+    ]
+  },
+  {
+    "query": "Will a gift receipt get me cash for an unused item?",
+    "predicted": "Gift returns",
+    "summary": "Gift recipients can return unused items with a gift receipt for store credit. The original buyer will not be notified.",
+    "review": false,
+    "draft": "The original buyer will not be notified",
+    "top": [
+      [
+        "Gift returns",
+        0.69714
+      ],
+      [
+        "Standard returns",
+        0.38943
+      ],
+      [
+        "Birthday voucher",
+        0.38697
+      ]
+    ]
+  },
+  {
+    "query": "How long after the delivery scan can I report a package as lost?",
+    "predicted": "Missing parcels",
+    "summary": "Wait 24 hours after the delivery scan before opening a missing parcel case. Provide the order number when reporting the loss.",
+    "review": false,
+    "draft": "Wait 24 hours.",
+    "top": [
+      [
+        "Missing parcels",
+        0.66083
+      ],
+      [
+        "Standard returns",
+        0.47013
+      ],
+      [
+        "Repair turnaround",
+        0.41485
+      ]
+    ]
+  },
+  {
+    "query": "When is it too late to correct the destination on my shipping order?",
+    "predicted": "Missing parcels",
+    "summary": "If tracking says delivered but the parcel is missing, check with neighbors and the building reception. Wait 24 hours after the delivery scan before opening a missing parcel case.",
+    "review": true,
+    "draft": "Wait for the delivery to arrive. Wait for a delivery to be rerouted. Wait 24 hours after the delivery arrives.",
+    "top": [
+      [
+        "Missing parcels",
+        0.51196
+      ],
+      [
+        "Changing an address",
+        0.50697
+      ],
+      [
+        "Repair turnaround",
+        0.41531
+      ]
+    ]
+  },
+  {
+    "query": "When will an express order placed after lunch be dispatched?",
+    "predicted": "Express delivery",
+    "summary": "Express orders placed before noon on a weekday ship the same day. Later orders leave on the next business day.",
+    "review": false,
+    "draft": "before noon",
+    "top": [
+      [
+        "Express delivery",
+        0.60666
+      ],
+      [
+        "Missing parcels",
+        0.39409
+      ],
+      [
+        "Changing an address",
+        0.36805
+      ]
+    ]
+  },
+  {
+    "query": "Why did my goods arrive in several packages?",
+    "predicted": "Split shipments",
+    "summary": "Each box has a separate tracking link. Customers pay the shipping fee only once.",
+    "review": true,
+    "draft": "Determine the reason for the loss.",
+    "top": [
+      [
+        "Split shipments",
+        0.50113
+      ],
+      [
+        "Missing parcels",
+        0.45528
+      ],
+      [
+        "Standard returns",
+        0.38947
+      ]
+    ]
+  },
+  {
+    "query": "How many points do I get per dollar?",
+    "predicted": "Reward points",
+    "summary": "Trail Club members earn one point for every dollar spent on gear. Rental fees and delivery charges earn no points.",
+    "review": false,
+    "draft": "One point",
+    "top": [
+      [
+        "Reward points",
+        0.56144
+      ],
+      [
+        "Family membership",
+        0.35509
+      ],
+      [
+        "Points expiry",
+        0.35315
+      ]
+    ]
+  },
+  {
+    "query": "Will I get advance notice before my points expire?",
+    "predicted": "Points expiry",
+    "summary": "Unused loyalty points expire 12 months after the date they were earned. An email reminder goes out 30 days before expiry.",
+    "review": false,
+    "draft": "a).",
+    "top": [
+      [
+        "Points expiry",
+        0.60203
+      ],
+      [
+        "Reward points",
+        0.38129
+      ],
+      [
+        "Birthday voucher",
+        0.34319
+      ]
+    ]
+  },
+  {
+    "query": "When do you send out the birthday offer?",
+    "predicted": "Birthday voucher",
+    "summary": "Members receive a $15 birthday voucher by email on the first day of their birthday month. The voucher expires at the end of that month.",
+    "review": true,
+    "draft": "the first day of their birthday",
+    "top": [
+      [
+        "Birthday voucher",
+        0.54304
+      ],
+      [
+        "Discount codes",
+        0.31998
+      ],
+      [
+        "Express delivery",
+        0.31243
+      ]
+    ]
+  },
+  {
+    "query": "Where can I invite someone to the family plan?",
+    "predicted": "Family membership",
+    "summary": "Up to four people can share a family membership. The primary member invites others by email from the account settings.",
+    "review": true,
+    "draft": "the primary member",
+    "top": [
+      [
+        "Family membership",
+        0.40378
+      ],
+      [
+        "Rental collection",
+        0.33175
+      ],
+      [
+        "Birthday voucher",
+        0.22943
+      ]
+    ]
+  },
+  {
+    "query": "Will a no-show for rented equipment get any refund?",
+    "predicted": "Rental cancellations",
+    "summary": "Later cancellations receive half the rental fee as store credit. Missed pickups receive no refund.",
+    "review": true,
+    "draft": "Call the store before closing. Call the return store. Call your store.",
+    "top": [
+      [
+        "Rental cancellations",
+        0.548
+      ],
+      [
+        "Late rental returns",
+        0.52289
+      ],
+      [
+        "Standard returns",
+        0.43816
+      ]
+    ]
+  },
+  {
+    "query": "May I extend a rental by telephone?",
+    "predicted": "Late rental returns",
+    "summary": "A late return costs one extra day of rental per overdue day. Call the store before closing to request an extension.",
+    "review": true,
+    "draft": "Call the store.",
+    "top": [
+      [
+        "Late rental returns",
+        0.42461
+      ],
+      [
+        "Rental collection",
+        0.37792
+      ],
+      [
+        "Rental cancellations",
+        0.34696
+      ]
+    ]
+  },
+  {
+    "query": "Does the person whose card was charged have to show up when collecting the rental?",
+    "predicted": "Rental deposits",
+    "summary": "The hold is released after the equipment passes inspection. The cardholder must attend pickup.",
+    "review": true,
+    "draft": "No",
+    "top": [
+      [
+        "Rental deposits",
+        0.51413
+      ],
+      [
+        "Duplicate charges",
+        0.40923
+      ],
+      [
+        "Rental collection",
+        0.38542
+      ]
+    ]
+  },
+  {
+    "query": "How early in the morning can we collect our rental?",
+    "predicted": "Rental collection",
+    "summary": "Check the kit with a staff member before leaving. Pickup starts at 9 am.",
+    "review": false,
+    "draft": "Pick up at 9 am. Bring a photo ID and the reservation email. Check the kit with a staff member before leaving. Pick up is due at 9 pm.",
+    "top": [
+      [
+        "Rental collection",
+        0.58737
+      ],
+      [
+        "Late rental returns",
+        0.52991
+      ],
+      [
+        "Rental cancellations",
+        0.431
+      ]
+    ]
+  },
+  {
+    "query": "How will I know when my refund has been processed?",
+    "predicted": "Refund timing",
+    "summary": "The customer receives a confirmation email when the refund is issued. Bank processing times can vary.",
+    "review": false,
+    "draft": "The customer receives a confirmation email when the refund is issued.",
+    "top": [
+      [
+        "Refund timing",
+        0.69361
+      ],
+      [
+        "Missing parcels",
+        0.33351
+      ],
+      [
+        "Standard returns",
+        0.33115
+      ]
+    ]
+  },
+  {
+    "query": "Can I use a voucher code together with a gift card?",
+    "predicted": "Discount codes",
+    "summary": "A discount code can be combined with a gift card. Apply the code at checkout before paying.",
+    "review": false,
+    "draft": "Apply the voucher code at checkout.",
+    "top": [
+      [
+        "Discount codes",
+        0.67318
+      ],
+      [
+        "Birthday voucher",
+        0.53193
+      ],
+      [
+        "Gift returns",
+        0.39405
+      ]
+    ]
+  },
+  {
+    "query": "Does the support team need my whole credit card number for duplicate billing?",
+    "predicted": "Duplicate charges",
+    "summary": "If both charges settle, send support the two transaction dates and the order number. Never request a full card number.",
+    "review": false,
+    "draft": "No",
+    "top": [
+      [
+        "Duplicate charges",
+        0.58042
+      ],
+      [
+        "Discount codes",
+        0.23943
+      ],
+      [
+        "Family membership",
+        0.22828
+      ]
+    ]
+  },
+  {
+    "query": "What tax details should we provide for a corporate invoice?",
+    "predicted": "Business invoices",
+    "summary": "To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch.",
+    "review": false,
+    "draft": "Enter the business name and tax ID.",
+    "top": [
+      [
+        "Business invoices",
+        0.59137
+      ],
+      [
+        "Rental deposits",
+        0.20854
+      ],
+      [
+        "Rental collection",
+        0.20515
+      ]
+    ]
+  },
+  {
+    "query": "My tent pole is damaged. Should I ship the entire shelter to the workshop?",
+    "predicted": "Broken tent poles",
+    "summary": "A replacement pole section can be shipped separately. Keep the tent body at home.",
+    "review": false,
+    "draft": "Ship the tent. Ship the damaged tent.",
+    "top": [
+      [
+        "Broken tent poles",
+        0.63509
+      ],
+      [
+        "Wet tents",
+        0.60016
+      ],
+      [
+        "Repair turnaround",
+        0.43673
+      ]
+    ]
+  },
+  {
+    "query": "I stuffed too much into my backpack and broke the zip. Does the warranty apply?",
+    "predicted": "Backpack zippers",
+    "summary": "A backpack zipper with a manufacturing fault is repaired free of charge for two years from purchase. Damage caused by overpacking is excluded.",
+    "review": false,
+    "draft": "No",
+    "top": [
+      [
+        "Backpack zippers",
+        0.6286
+      ],
+      [
+        "Boot exchanges",
+        0.3695
+      ],
+      [
+        "Standard returns",
+        0.25722
+      ]
+    ]
+  },
+  {
+    "query": "What will I pay for my first inflatable sleeping pad puncture kit?",
+    "predicted": "Sleeping pad leaks",
+    "summary": "Request a patch kit through the repair form. The first patch kit is free for each sleeping pad.",
+    "review": true,
+    "draft": "Obtain a patch kit.",
+    "top": [
+      [
+        "Sleeping pad leaks",
+        0.4947
+      ],
+      [
+        "Wet tents",
+        0.27975
+      ],
+      [
+        "Rental deposits",
+        0.27282
+      ]
+    ]
+  },
+  {
+    "query": "Does the repair estimate cover postage back to me?",
+    "predicted": "Repair turnaround",
+    "summary": "The technician must obtain approval before charging for extra work. Return shipping is included in the repair quote.",
+    "review": true,
+    "draft": "No",
+    "top": [
+      [
+        "Repair turnaround",
+        0.39474
+      ],
+      [
+        "Missing parcels",
+        0.36891
+      ],
+      [
+        "Backpack zippers",
+        0.31709
+      ]
+    ]
+  },
+  {
+    "query": "What evidence should I attach to my tent return if it lets in water?",
+    "predicted": "Wet tents",
+    "summary": "Include all poles, stakes and the rainfly. If the tent leaked, attach photos of the leak to the return request.",
+    "review": false,
+    "draft": "Photos of the leak.",
+    "top": [
+      [
+        "Wet tents",
+        0.71611
+      ],
+      [
+        "Broken tent poles",
+        0.41272
+      ],
+      [
+        "Sleeping pad leaks",
+        0.30649
+      ]
+    ]
+  },
+  {
+    "query": "Does the return clock start when I pre-order or on arrival?",
+    "predicted": "Standard returns",
+    "summary": "Include the order number and keep the original tags attached. The return window starts when the parcel arrives, even for preorders.",
+    "review": true,
+    "draft": "Pre-order",
+    "top": [
+      [
+        "Standard returns",
+        0.49445
+      ],
+      [
+        "Refund timing",
+        0.37281
+      ],
+      [
+        "Express delivery",
+        0.32013
+      ]
+    ]
+  },
+  {
+    "query": "What packaging do I need for a hiking boot exchange?",
+    "predicted": "Boot exchanges",
+    "summary": "Boots worn on an outdoor trail are ineligible for a size exchange. Return both boots in their original box.",
+    "review": true,
+    "draft": "original box",
+    "top": [
+      [
+        "Boot exchanges",
+        0.5197
+      ],
+      [
+        "Wet tents",
+        0.36735
+      ],
+      [
+        "Rental collection",
+        0.33023
+      ]
+    ]
+  },
+  {
+    "query": "How do I receive credit when sending back a gift?",
+    "predicted": "Gift returns",
+    "summary": "The original buyer will not be notified. Credit is issued by email after inspection.",
+    "review": false,
+    "draft": "a gift receipt",
+    "top": [
+      [
+        "Gift returns",
+        0.69138
+      ],
+      [
+        "Discount codes",
+        0.42841
+      ],
+      [
+        "Refund timing",
+        0.36291
+      ]
+    ]
+  },
+  {
+    "query": "What information do I give you to report a missing package?",
+    "predicted": "Missing parcels",
+    "summary": "Wait 24 hours after the delivery scan before opening a missing parcel case. Provide the order number when reporting the loss.",
+    "review": true,
+    "draft": "Wait 24 hours.",
+    "top": [
+      [
+        "Missing parcels",
+        0.50361
+      ],
+      [
+        "Broken tent poles",
+        0.31376
+      ],
+      [
+        "Standard returns",
+        0.28284
+      ]
+    ]
+  },
+  {
+    "query": "Who should redirect my parcel if the label is already printed?",
+    "predicted": "Changing an address",
+    "summary": "After that, contact the carrier to request a redirect. Support agents cannot reroute a dispatched order.",
+    "review": true,
+    "draft": "Support agents",
+    "top": [
+      [
+        "Changing an address",
+        0.50436
+      ],
+      [
+        "Missing parcels",
+        0.36361
+      ],
+      [
+        "Standard returns",
+        0.33675
+      ]
+    ]
+  },
+  {
+    "query": "Can you ship an oversized kayak with express delivery?",
+    "predicted": "Express delivery",
+    "summary": "Later orders leave on the next business day. Express shipping is unavailable for oversized kayaks.",
+    "review": false,
+    "draft": "a weekday ship",
+    "top": [
+      [
+        "Express delivery",
+        0.65314
+      ],
+      [
+        "Changing an address",
+        0.32229
+      ],
+      [
+        "Boot exchanges",
+        0.26928
+      ]
+    ]
+  },
+  {
+    "query": "Are there different tracking links for a shipment split into multiple boxes?",
+    "predicted": "Split shipments",
+    "summary": "An order may arrive in separate boxes when items ship from different warehouses. Each box has a separate tracking link.",
+    "review": false,
+    "draft": "yes",
+    "top": [
+      [
+        "Split shipments",
+        0.74055
+      ],
+      [
+        "Changing an address",
+        0.24778
+      ],
+      [
+        "Discount codes",
+        0.24454
+      ]
+    ]
+  },
+  {
+    "query": "When are reward points added to my balance?",
+    "predicted": "Reward points",
+    "summary": "Rental fees and delivery charges earn no points. Points appear after dispatch.",
+    "review": true,
+    "draft": "30 days before expiry",
+    "top": [
+      [
+        "Reward points",
+        0.51518
+      ],
+      [
+        "Points expiry",
+        0.4225
+      ],
+      [
+        "Rental deposits",
+        0.27379
+      ]
+    ]
+  },
+  {
+    "query": "Can you reinstate my expired points?",
+    "predicted": "Points expiry",
+    "summary": "An email reminder goes out 30 days before expiry. Expired points cannot be restored.",
+    "review": false,
+    "draft": "No",
+    "top": [
+      [
+        "Points expiry",
+        0.63667
+      ],
+      [
+        "Reward points",
+        0.32411
+      ],
+      [
+        "Birthday voucher",
+        0.23468
+      ]
+    ]
+  },
+  {
+    "query": "Can the birthday discount be applied to rentals?",
+    "predicted": "Birthday voucher",
+    "summary": "The voucher expires at the end of that month. It is valid for gear purchases only.",
+    "review": true,
+    "draft": "No",
+    "top": [
+      [
+        "Birthday voucher",
+        0.54664
+      ],
+      [
+        "Discount codes",
+        0.42609
+      ],
+      [
+        "Late rental returns",
+        0.35998
+      ]
+    ]
+  },
+  {
+    "query": "Do invited family members keep separate loyalty balances?",
+    "predicted": "Family membership",
+    "summary": "The primary member invites others by email from the account settings. All members share one points balance.",
+    "review": false,
+    "draft": "No",
+    "top": [
+      [
+        "Family membership",
+        0.55352
+      ],
+      [
+        "Points expiry",
+        0.27482
+      ],
+      [
+        "Discount codes",
+        0.25125
+      ]
+    ]
+  },
+  {
+    "query": "What is the last time I can cancel my rented camping kit and still get a full refund?",
+    "predicted": "Rental cancellations",
+    "summary": "Later cancellations receive half the rental fee as store credit. Missed pickups receive no refund.",
+    "review": false,
+    "draft": "a full refund",
+    "top": [
+      [
+        "Rental cancellations",
+        0.63103
+      ],
+      [
+        "Late rental returns",
+        0.47703
+      ],
+      [
+        "Standard returns",
+        0.39849
+      ]
+    ]
+  },
+  {
+    "query": "My hired kit went uncollected because my flight was delayed. How much of the booking fee comes back to me?",
+    "predicted": null,
+    "summary": "",
+    "review": false,
+    "draft": "",
+    "top": [
+      [
+        "Rental collection",
+        0.35647
+      ],
+      [
+        "Rental cancellations",
+        0.35463
+      ],
+      [
+        "Late rental returns",
+        0.35131
+      ]
+    ]
+  },
+  {
+    "query": "At what time on my final rental day must I drop the equipment off?",
+    "predicted": "Rental cancellations",
+    "summary": "Cancel a gear rental at least 48 hours before pickup for a full refund. Later cancellations receive half the rental fee as store credit.",
+    "review": false,
+    "draft": "9 pm",
+    "top": [
+      [
+        "Rental cancellations",
+        0.60891
+      ],
+      [
+        "Rental collection",
+        0.60602
+      ],
+      [
+        "Late rental returns",
+        0.56733
+      ]
+    ]
+  },
+  {
+    "query": "Our trip is running long. How should we arrange to keep our rented gear past the deadline?",
+    "predicted": "Rental cancellations",
+    "summary": "Cancel a gear rental at least 48 hours before pickup for a full refund. Later cancellations receive half the rental fee as store credit.",
+    "review": false,
+    "draft": "Book a rental. Bring a photo ID and the reservation email. Bring the kit. Call the store.",
+    "top": [
+      [
+        "Rental cancellations",
+        0.58877
+      ],
+      [
+        "Rental collection",
+        0.5106
+      ],
+      [
+        "Late rental returns",
+        0.48349
+      ]
+    ]
+  },
+  {
+    "query": "What deposit does the shop put on my card when I collect a rental?",
+    "predicted": "Rental deposits",
+    "summary": "A deposit of $100 is held on the payment card when collecting rented gear. The hold is released after the equipment passes inspection.",
+    "review": false,
+    "draft": "$100",
+    "top": [
+      [
+        "Rental deposits",
+        0.73308
+      ],
+      [
+        "Rental collection",
+        0.42706
+      ],
+      [
+        "Late rental returns",
+        0.32774
+      ]
+    ]
+  },
+  {
+    "query": "My wife put the rental security deposit on her card. Can I collect the equipment without her?",
+    "predicted": "Rental deposits",
+    "summary": "The hold is released after the equipment passes inspection. The cardholder must attend pickup.",
+    "review": true,
+    "draft": "No.",
+    "top": [
+      [
+        "Rental deposits",
+        0.53491
+      ],
+      [
+        "Rental collection",
+        0.47567
+      ],
+      [
+        "Gift returns",
+        0.33019
+      ]
+    ]
+  },
+  {
+    "query": "What paperwork do I need at the rental counter when I pick up my gear?",
+    "predicted": "Rental collection",
+    "summary": "Bring a photo ID and the reservation email to collect rental equipment. Check the kit with a staff member before leaving.",
+    "review": false,
+    "draft": "Bring a photo ID and the reservation email.",
+    "top": [
+      [
+        "Rental collection",
+        0.64962
+      ],
+      [
+        "Rental deposits",
+        0.50812
+      ],
+      [
+        "Rental cancellations",
+        0.40553
+      ]
+    ]
+  },
+  {
+    "query": "We have an early train. What's the earliest we can collect our booked equipment in the morning?",
+    "predicted": "Rental collection",
+    "summary": "Check the kit with a staff member before leaving. Pickup starts at 9 am.",
+    "review": false,
+    "draft": "Pick up at 9 am.",
+    "top": [
+      [
+        "Rental collection",
+        0.59951
+      ],
+      [
+        "Express delivery",
+        0.36946
+      ],
+      [
+        "Standard returns",
+        0.35975
+      ]
+    ]
+  },
+  {
+    "query": "After a return passes inspection, how many days should I allow for the refund to arrive?",
+    "predicted": "Refund timing",
+    "summary": "After a return passes inspection, refunds reach the original payment method in 5 to 7 business days. The customer receives a confirmation email when the refund is issued.",
+    "review": false,
+    "draft": "5 to 7 business days",
+    "top": [
+      [
+        "Refund timing",
+        0.73349
+      ],
+      [
+        "Standard returns",
+        0.4708
+      ],
+      [
+        "Repair turnaround",
+        0.45325
+      ]
+    ]
+  },
+  {
+    "query": "How will the store let me know it has issued my refund?",
+    "predicted": "Refund timing",
+    "summary": "After a return passes inspection, refunds reach the original payment method in 5 to 7 business days. The customer receives a confirmation email when the refund is issued.",
+    "review": false,
+    "draft": "Receive a confirmation email when the refund is issued.",
+    "top": [
+      [
+        "Refund timing",
+        0.55667
+      ],
+      [
+        "Gift returns",
+        0.50126
+      ],
+      [
+        "Missing parcels",
+        0.3861
+      ]
+    ]
+  },
+  {
+    "query": "How many coupon codes can I redeem in a single purchase?",
+    "predicted": "Discount codes",
+    "summary": "Only one promotional code may be used per order. A discount code can be combined with a gift card.",
+    "review": false,
+    "draft": "One coupon code per order.",
+    "top": [
+      [
+        "Discount codes",
+        0.71758
+      ],
+      [
+        "Birthday voucher",
+        0.3955
+      ],
+      [
+        "Gift returns",
+        0.23109
+      ]
+    ]
+  },
+  {
+    "query": "I found a promo code while placing my order. At what point in the purchase do I enter it?",
+    "predicted": "Discount codes",
+    "summary": "A discount code can be combined with a gift card. Apply the code at checkout before paying.",
+    "review": false,
+    "draft": "",
+    "top": [
+      [
+        "Discount codes",
+        0.64394
+      ],
+      [
+        "Birthday voucher",
+        0.44447
+      ],
+      [
+        "Standard returns",
+        0.34009
+      ]
+    ]
+  },
+  {
+    "query": "Why might I see another pending payment for the same order on my card statement?",
+    "predicted": "Duplicate charges",
+    "summary": "A second pending card charge may be a temporary authorization. If both charges settle, send support the two transaction dates and the order number.",
+    "review": false,
+    "draft": "a second pending card charge",
+    "top": [
+      [
+        "Duplicate charges",
+        0.76344
+      ],
+      [
+        "Discount codes",
+        0.31383
+      ],
+      [
+        "Missing parcels",
+        0.30187
+      ]
+    ]
+  },
+  {
+    "query": "The customer has two settled debits for one order. What identifying information should I collect to investigate the double billing?",
+    "predicted": "Duplicate charges",
+    "summary": "If both charges settle, send support the two transaction dates and the order number. Never request a full card number.",
+    "review": false,
+    "draft": "a card number",
+    "top": [
+      [
+        "Duplicate charges",
+        0.57305
+      ],
+      [
+        "Split shipments",
+        0.37072
+      ],
+      [
+        "Business invoices",
+        0.30459
+      ]
+    ]
+  },
+  {
+    "query": "Which company details must I enter to get a business invoice?",
+    "predicted": "Business invoices",
+    "summary": "To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch.",
+    "review": false,
+    "draft": "a business name and tax ID.",
+    "top": [
+      [
+        "Business invoices",
+        0.69272
+      ],
+      [
+        "Rental collection",
+        0.27029
+      ],
+      [
+        "Missing parcels",
+        0.20435
+      ]
+    ]
+  },
+  {
+    "query": "Our accountant lost the invoice we already received. How can the help desk get another copy to us?",
+    "predicted": "Business invoices",
+    "summary": "To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch.",
+    "review": false,
+    "draft": "Enter the invoice information.",
+    "top": [
+      [
+        "Business invoices",
+        0.57064
+      ],
+      [
+        "Missing parcels",
+        0.35184
+      ],
+      [
+        "Late rental returns",
+        0.31354
+      ]
+    ]
+  },
+  {
+    "query": "What should I send the repair team when a tent pole breaks in two?",
+    "predicted": "Broken tent poles",
+    "summary": "For a snapped tent pole, send a photo of the break and the tent model number to the repair desk. A replacement pole section can be shipped separately.",
+    "review": false,
+    "draft": "Photo of the break and the tent model number.",
+    "top": [
+      [
+        "Broken tent poles",
+        0.72984
+      ],
+      [
+        "Wet tents",
+        0.5736
+      ],
+      [
+        "Backpack zippers",
+        0.40446
+      ]
+    ]
+  },
+  {
+    "query": "I only need a replacement section for a damaged pole. What should I do with the tent fabric?",
+    "predicted": "Broken tent poles",
+    "summary": "For a snapped tent pole, send a photo of the break and the tent model number to the repair desk. A replacement pole section can be shipped separately.",
+    "review": false,
+    "draft": "Attach the tent to the repair desk.",
+    "top": [
+      [
+        "Broken tent poles",
+        0.71237
+      ],
+      [
+        "Wet tents",
+        0.49778
+      ],
+      [
+        "Backpack zippers",
+        0.33428
+      ]
+    ]
+  },
+  {
+    "query": "How long is a manufacturer's defect in a backpack zipper covered for free repair?",
+    "predicted": "Backpack zippers",
+    "summary": "A backpack zipper with a manufacturing fault is repaired free of charge for two years from purchase. Damage caused by overpacking is excluded.",
+    "review": false,
+    "draft": "two years",
+    "top": [
+      [
+        "Backpack zippers",
+        0.75476
+      ],
+      [
+        "Boot exchanges",
+        0.36368
+      ],
+      [
+        "Repair turnaround",
+        0.3217
+      ]
+    ]
+  },
+  {
+    "query": "I want to file a warranty claim for a stuck zip on my hiking pack. What supporting material should I supply?",
+    "predicted": "Backpack zippers",
+    "summary": "Damage caused by overpacking is excluded. Send proof of purchase and a close-up photo of the zipper.",
+    "review": false,
+    "draft": "a zipper",
+    "top": [
+      [
+        "Backpack zippers",
+        0.55296
+      ],
+      [
+        "Wet tents",
+        0.3654
+      ],
+      [
+        "Boot exchanges",
+        0.29936
+      ]
+    ]
+  },
+  {
+    "query": "How should I document a hole in a sleeping pad that's losing air?",
+    "predicted": "Sleeping pad leaks",
+    "summary": "For a leaking sleeping pad, mark the puncture and photograph the location. Request a patch kit through the repair form.",
+    "review": false,
+    "draft": "Mark the puncture and photograph the location.",
+    "top": [
+      [
+        "Sleeping pad leaks",
+        0.55056
+      ],
+      [
+        "Wet tents",
+        0.31701
+      ],
+      [
+        "Broken tent poles",
+        0.22855
+      ]
+    ]
+  },
+  {
+    "query": "My mattress for camping has a tiny air leak. Where do I place a request for a patch kit?",
+    "predicted": "Sleeping pad leaks",
+    "summary": "Request a patch kit through the repair form. The first patch kit is free for each sleeping pad.",
+    "review": false,
+    "draft": "a repair form",
+    "top": [
+      [
+        "Sleeping pad leaks",
+        0.57574
+      ],
+      [
+        "Wet tents",
+        0.42055
+      ],
+      [
+        "Broken tent poles",
+        0.24941
+      ]
+    ]
+  },
+  {
+    "query": "What is the usual turnaround time once the repair workshop receives my item?",
+    "predicted": "Repair turnaround",
+    "summary": "Workshop repairs usually take 10 business days after the item arrives. The technician must obtain approval before charging for extra work.",
+    "review": false,
+    "draft": "10 business days",
+    "top": [
+      [
+        "Repair turnaround",
+        0.77379
+      ],
+      [
+        "Standard returns",
+        0.4468
+      ],
+      [
+        "Refund timing",
+        0.41912
+      ]
+    ]
+  },
+  {
+    "query": "Do I need to budget separately for postage when the workshop sends my repaired equipment back?",
+    "predicted": "Repair turnaround",
+    "summary": "The technician must obtain approval before charging for extra work. Return shipping is included in the repair quote.",
+    "review": false,
+    "draft": "Yes",
+    "top": [
+      [
+        "Repair turnaround",
+        0.55601
+      ],
+      [
+        "Rental collection",
+        0.40431
+      ],
+      [
+        "Standard returns",
+        0.40134
+      ]
+    ]
+  },
+  {
+    "query": "How should I prepare a rain-soaked tent before returning it for inspection?",
+    "predicted": "Wet tents",
+    "summary": "Do not pack or ship a wet tent. Air-dry the tent completely before sending it back for inspection.",
+    "review": false,
+    "draft": "Air-dry the tent.",
+    "top": [
+      [
+        "Wet tents",
+        0.77294
+      ],
+      [
+        "Broken tent poles",
+        0.30786
+      ],
+      [
+        "Rental collection",
+        0.29495
+      ]
+    ]
+  },
+  {
+    "query": "Water came through the tent roof. Which accessories need to go in the box with the tent for its return?",
+    "predicted": "Wet tents",
+    "summary": "Include all poles, stakes and the rainfly. If the tent leaked, attach photos of the leak to the return request.",
+    "review": false,
+    "draft": "Attach the tent to the roof.",
+    "top": [
+      [
+        "Wet tents",
+        0.70783
+      ],
+      [
+        "Broken tent poles",
+        0.48365
+      ],
+      [
+        "Rental collection",
+        0.29158
+      ]
+    ]
+  },
+  {
+    "query": "How long after delivery can I return an unused piece of equipment?",
+    "predicted": "Standard returns",
+    "summary": "Customers may return unused gear within 30 days of delivery. Include the order number and keep the original tags attached.",
+    "review": false,
+    "draft": "30 days",
+    "top": [
+      [
+        "Standard returns",
+        0.73031
+      ],
+      [
+        "Missing parcels",
+        0.49118
+      ],
+      [
+        "Late rental returns",
+        0.4817
+      ]
+    ]
+  },
+  {
+    "query": "I'm sending back some unused gear. What should I leave attached to it?",
+    "predicted": "Standard returns",
+    "summary": "Customers may return unused gear within 30 days of delivery. Include the order number and keep the original tags attached.",
+    "review": true,
+    "draft": "a receipt.",
+    "top": [
+      [
+        "Standard returns",
+        0.5174
+      ],
+      [
+        "Rental collection",
+        0.35928
+      ],
+      [
+        "Rental cancellations",
+        0.32841
+      ]
+    ]
+  },
+  {
+    "query": "I only tried my hiking boots in the living room. What is the deadline for exchanging them for a different size?",
+    "predicted": "Boot exchanges",
+    "summary": "Hiking boots worn only indoors can be exchanged for another size within 14 days of delivery. Boots worn on an outdoor trail are ineligible for a size exchange.",
+    "review": false,
+    "draft": "14 days",
+    "top": [
+      [
+        "Boot exchanges",
+        0.77609
+      ],
+      [
+        "Rental cancellations",
+        0.33732
+      ],
+      [
+        "Late rental returns",
+        0.33011
+      ]
+    ]
+  },
+  {
+    "query": "I'm swapping a pair of hiking boots for a better fit. How should I package them for the trip back?",
+    "predicted": "Boot exchanges",
+    "summary": "Boots worn on an outdoor trail are ineligible for a size exchange. Return both boots in their original box.",
+    "review": false,
+    "draft": "Return the boots in their original box.",
+    "top": [
+      [
+        "Boot exchanges",
+        0.66935
+      ],
+      [
+        "Backpack zippers",
+        0.34793
+      ],
+      [
+        "Wet tents",
+        0.31146
+      ]
+    ]
+  },
+  {
+    "query": "What do I receive in exchange for returning an unused gift with a gift receipt?",
+    "predicted": "Gift returns",
+    "summary": "The original buyer will not be notified. Credit is issued by email after inspection.",
+    "review": false,
+    "draft": "Credit",
+    "top": [
+      [
+        "Gift returns",
+        0.75952
+      ],
+      [
+        "Standard returns",
+        0.40784
+      ],
+      [
+        "Discount codes",
+        0.40478
+      ]
+    ]
+  },
+  {
+    "query": "If I take back a present, how will the shop deliver my credit once it checks the item?",
+    "predicted": "Gift returns",
+    "summary": "The original buyer will not be notified. Credit is issued by email after inspection.",
+    "review": false,
+    "draft": "a gift receipt",
+    "top": [
+      [
+        "Gift returns",
+        0.65234
+      ],
+      [
+        "Standard returns",
+        0.47394
+      ],
+      [
+        "Refund timing",
+        0.43233
+      ]
+    ]
+  },
+  {
+    "query": "My parcel is missing although tracking shows delivery. How long do I wait before opening a case?",
+    "predicted": "Missing parcels",
+    "summary": "If tracking says delivered but the parcel is missing, check with neighbors and the building reception. Wait 24 hours after the delivery scan before opening a missing parcel case.",
+    "review": false,
+    "draft": "Wait 24 hours.",
+    "top": [
+      [
+        "Missing parcels",
+        0.79665
+      ],
+      [
+        "Standard returns",
+        0.45388
+      ],
+      [
+        "Repair turnaround",
+        0.38782
+      ]
+    ]
+  },
+  {
+    "query": "I've waited long enough to report a lost delivery. Which reference will the agent need?",
+    "predicted": "Missing parcels",
+    "summary": "Wait 24 hours after the delivery scan before opening a missing parcel case. Provide the order number when reporting the loss.",
+    "review": true,
+    "draft": "Check the delivery address. Provide the delivery number. Reroute a lost delivery.",
+    "top": [
+      [
+        "Missing parcels",
+        0.53811
+      ],
+      [
+        "Changing an address",
+        0.43818
+      ],
+      [
+        "Standard returns",
+        0.35809
+      ]
+    ]
+  },
+  {
+    "query": "What event ends my ability to edit the delivery address on my order?",
+    "predicted": "Changing an address",
+    "summary": "A shipping address can be edited until the warehouse prints the shipping label. After that, contact the carrier to request a redirect.",
+    "review": false,
+    "draft": "Contact the shipping company.",
+    "top": [
+      [
+        "Changing an address",
+        0.63055
+      ],
+      [
+        "Missing parcels",
+        0.37099
+      ],
+      [
+        "Express delivery",
+        0.30932
+      ]
+    ]
+  },
+  {
+    "query": "I need my package sent somewhere else and the label has already been printed. Who can I ask to divert it?",
+    "predicted": "Changing an address",
+    "summary": "After that, contact the carrier to request a redirect. Support agents cannot reroute a dispatched order.",
+    "review": true,
+    "draft": "Support agents",
+    "top": [
+      [
+        "Changing an address",
+        0.4358
+      ],
+      [
+        "Missing parcels",
+        0.36287
+      ],
+      [
+        "Business invoices",
+        0.29138
+      ]
+    ]
+  },
+  {
+    "query": "What is the weekday cutoff for getting an express order dispatched today?",
+    "predicted": "Express delivery",
+    "summary": "Express orders placed before noon on a weekday ship the same day. Later orders leave on the next business day.",
+    "review": false,
+    "draft": "a weekday",
+    "top": [
+      [
+        "Express delivery",
+        0.59401
+      ],
+      [
+        "Missing parcels",
+        0.425
+      ],
+      [
+        "Late rental returns",
+        0.33519
+      ]
+    ]
+  },
+  {
+    "query": "I need an oversized kayak in a hurry. Does it qualify for the fastest shipping option?",
+    "predicted": "Express delivery",
+    "summary": "Later orders leave on the next business day. Express shipping is unavailable for oversized kayaks.",
+    "review": true,
+    "draft": "No",
+    "top": [
+      [
+        "Express delivery",
+        0.53056
+      ],
+      [
+        "Split shipments",
+        0.22687
+      ],
+      [
+        "Boot exchanges",
+        0.20123
+      ]
+    ]
+  },
+  {
+    "query": "Why might products I ordered together come in different packages?",
+    "predicted": "Split shipments",
+    "summary": "An order may arrive in separate boxes when items ship from different warehouses. Each box has a separate tracking link.",
+    "review": true,
+    "draft": "tracking link",
+    "top": [
+      [
+        "Split shipments",
+        0.454
+      ],
+      [
+        "Discount codes",
+        0.33525
+      ],
+      [
+        "Duplicate charges",
+        0.295
+      ]
+    ]
+  },
+  {
+    "query": "My purchase is coming in three boxes. How many delivery fees will I owe?",
+    "predicted": "Split shipments",
+    "summary": "Each box has a separate tracking link. Customers pay the shipping fee only once.",
+    "review": false,
+    "draft": "I will pay the shipping fee only once.",
+    "top": [
+      [
+        "Split shipments",
+        0.5703
+      ],
+      [
+        "Discount codes",
+        0.36093
+      ],
+      [
+        "Missing parcels",
+        0.34108
+      ]
+    ]
+  },
+  {
+    "query": "At what rate do I earn Trail Club points for buying equipment?",
+    "predicted": "Reward points",
+    "summary": "Trail Club members earn one point for every dollar spent on gear. Rental fees and delivery charges earn no points.",
+    "review": false,
+    "draft": "one point",
+    "top": [
+      [
+        "Reward points",
+        0.73687
+      ],
+      [
+        "Rental deposits",
+        0.38774
+      ],
+      [
+        "Birthday voucher",
+        0.3576
+      ]
+    ]
+  },
+  {
+    "query": "I've just bought new gear. When should the reward show up in my club account?",
+    "predicted": "Reward points",
+    "summary": "Trail Club members earn one point for every dollar spent on gear. Rental fees and delivery charges earn no points.",
+    "review": true,
+    "draft": "30 days after delivery",
+    "top": [
+      [
+        "Reward points",
+        0.50553
+      ],
+      [
+        "Birthday voucher",
+        0.48719
+      ],
+      [
+        "Standard returns",
+        0.40462
+      ]
+    ]
+  },
+  {
+    "query": "How old can unused points get before they expire?",
+    "predicted": "Points expiry",
+    "summary": "Unused loyalty points expire 12 months after the date they were earned. An email reminder goes out 30 days before expiry.",
+    "review": false,
+    "draft": "30 days",
+    "top": [
+      [
+        "Points expiry",
+        0.76912
+      ],
+      [
+        "Birthday voucher",
+        0.40942
+      ],
+      [
+        "Reward points",
+        0.37493
+      ]
+    ]
+  },
+  {
+    "query": "I forgot to spend my loyalty balance before the deadline. Can support put the lost points back?",
+    "predicted": "Points expiry",
+    "summary": "Unused loyalty points expire 12 months after the date they were earned. An email reminder goes out 30 days before expiry.",
+    "review": false,
+    "draft": "I have to cancel my loyalty balance.",
+    "top": [
+      [
+        "Points expiry",
+        0.58884
+      ],
+      [
+        "Reward points",
+        0.30806
+      ],
+      [
+        "Late rental returns",
+        0.30268
+      ]
+    ]
+  },
+  {
+    "query": "What is the value of the club's birthday coupon?",
+    "predicted": "Birthday voucher",
+    "summary": "Members receive a $15 birthday voucher by email on the first day of their birthday month. The voucher expires at the end of that month.",
+    "review": false,
+    "draft": "15",
+    "top": [
+      [
+        "Birthday voucher",
+        0.56174
+      ],
+      [
+        "Reward points",
+        0.36944
+      ],
+      [
+        "Discount codes",
+        0.31319
+      ]
+    ]
+  },
+  {
+    "query": "I got my birthday offer last week. What kind of purchase can I spend it on?",
+    "predicted": "Birthday voucher",
+    "summary": "The voucher expires at the end of that month. It is valid for gear purchases only.",
+    "review": false,
+    "draft": "I can spend it on a gift card.",
+    "top": [
+      [
+        "Birthday voucher",
+        0.55948
+      ],
+      [
+        "Discount codes",
+        0.38121
+      ],
+      [
+        "Gift returns",
+        0.28041
+      ]
+    ]
+  },
+  {
+    "query": "How many people fit on a single family plan?",
+    "predicted": "Family membership",
+    "summary": "Up to four people can share a family membership. The primary member invites others by email from the account settings.",
+    "review": true,
+    "draft": "4",
+    "top": [
+      [
+        "Family membership",
+        0.44999
+      ],
+      [
+        "Discount codes",
+        0.12668
+      ],
+      [
+        "Split shipments",
+        0.11201
+      ]
+    ]
+  },
+  {
+    "query": "Once everyone joins our family plan, do we each build up our own rewards total?",
+    "predicted": "Family membership",
+    "summary": "The primary member invites others by email from the account settings. All members share one points balance.",
+    "review": true,
+    "draft": "Yes.",
+    "top": [
+      [
+        "Family membership",
+        0.41506
+      ],
+      [
+        "Birthday voucher",
+        0.3035
+      ],
+      [
+        "Discount codes",
+        0.2961
+      ]
+    ]
+  },
+  {
+    "query": "Is there a minimum age for renting camping equipment?",
+    "predicted": "Rental collection",
+    "summary": "Check the kit with a staff member before leaving. Pickup starts at 9 am.",
+    "review": true,
+    "draft": "12 years",
+    "top": [
+      [
+        "Rental collection",
+        0.38818
+      ],
+      [
+        "Wet tents",
+        0.33281
+      ],
+      [
+        "Rental deposits",
+        0.30078
+      ]
+    ]
+  },
+  {
+    "query": "Which credit card networks do you accept for rental deposits?",
+    "predicted": "Rental deposits",
+    "summary": "The hold is released after the equipment passes inspection. The cardholder must attend pickup.",
+    "review": true,
+    "draft": "credit card networks",
+    "top": [
+      [
+        "Rental deposits",
+        0.52012
+      ],
+      [
+        "Rental collection",
+        0.31195
+      ],
+      [
+        "Reward points",
+        0.29254
+      ]
+    ]
+  },
+  {
+    "query": "What fee do you charge to print a prepaid return label?",
+    "predicted": null,
+    "summary": "",
+    "review": false,
+    "draft": "",
+    "top": [
+      [
+        "Rental deposits",
+        0.33802
+      ],
+      [
+        "Discount codes",
+        0.32857
+      ],
+      [
+        "Birthday voucher",
+        0.32071
+      ]
+    ]
+  },
+  {
+    "query": "Who pays the shipping costs for a hiking boot size exchange?",
+    "predicted": "Boot exchanges",
+    "summary": "Hiking boots worn only indoors can be exchanged for another size within 14 days of delivery. Boots worn on an outdoor trail are ineligible for a size exchange.",
+    "review": false,
+    "draft": "the owner",
+    "top": [
+      [
+        "Boot exchanges",
+        0.60787
+      ],
+      [
+        "Split shipments",
+        0.3784
+      ],
+      [
+        "Reward points",
+        0.31518
+      ]
+    ]
+  },
+  {
+    "query": "Do replacement tent poles come in carbon fiber?",
+    "predicted": "Broken tent poles",
+    "summary": "A replacement pole section can be shipped separately. Keep the tent body at home.",
+    "review": true,
+    "draft": "Obtain a replacement tent pole.",
+    "top": [
+      [
+        "Broken tent poles",
+        0.49744
+      ],
+      [
+        "Wet tents",
+        0.37906
+      ],
+      [
+        "Backpack zippers",
+        0.21388
+      ]
+    ]
+  },
+  {
+    "query": "Which zip repair shop is closest to downtown Seattle?",
+    "predicted": null,
+    "summary": "",
+    "review": false,
+    "draft": "",
+    "top": [
+      [
+        "Rental collection",
+        0.2544
+      ],
+      [
+        "Rental cancellations",
+        0.25335
+      ],
+      [
+        "Missing parcels",
+        0.24719
+      ]
+    ]
+  },
+  {
+    "query": "How much extra does express shipping cost for a backpack?",
+    "predicted": "Express delivery",
+    "summary": "Express orders placed before noon on a weekday ship the same day. Later orders leave on the next business day.",
+    "review": true,
+    "draft": "a weekday ship",
+    "top": [
+      [
+        "Express delivery",
+        0.39318
+      ],
+      [
+        "Split shipments",
+        0.34993
+      ],
+      [
+        "Boot exchanges",
+        0.29256
+      ]
+    ]
+  },
+  {
+    "query": "Can my order be delivered to a military post office box?",
+    "predicted": "Changing an address",
+    "summary": "A shipping address can be edited until the warehouse prints the shipping label. After that, contact the carrier to request a redirect.",
+    "review": true,
+    "draft": "Orders can be delivered to a military post office box.",
+    "top": [
+      [
+        "Changing an address",
+        0.44078
+      ],
+      [
+        "Split shipments",
+        0.40676
+      ],
+      [
+        "Missing parcels",
+        0.34891
+      ]
+    ]
+  },
+  {
+    "query": "Which currencies can you show on a company invoice?",
+    "predicted": "Business invoices",
+    "summary": "To obtain a company invoice, enter the business name and tax ID at checkout. Download the invoice from the order history after dispatch.",
+    "review": true,
+    "draft": "US Dollar",
+    "top": [
+      [
+        "Business invoices",
+        0.38594
+      ],
+      [
+        "Rental deposits",
+        0.19615
+      ],
+      [
+        "Discount codes",
+        0.14577
+      ]
+    ]
+  },
+  {
+    "query": "Can a gift recipient use their return credit at a physical store?",
+    "predicted": "Gift returns",
+    "summary": "Gift recipients can return unused items with a gift receipt for store credit. The original buyer will not be notified.",
+    "review": false,
+    "draft": "No",
+    "top": [
+      [
+        "Gift returns",
+        0.7578
+      ],
+      [
+        "Discount codes",
+        0.39579
+      ],
+      [
+        "Standard returns",
+        0.36342
+      ]
+    ]
+  },
+  {
+    "query": "How many reward points do I need to redeem a ten dollar discount?",
+    "predicted": "Reward points",
+    "summary": "Trail Club members earn one point for every dollar spent on gear. Rental fees and delivery charges earn no points.",
+    "review": true,
+    "draft": "One point for every dollar spent on gear.",
+    "top": [
+      [
+        "Reward points",
+        0.48579
+      ],
+      [
+        "Discount codes",
+        0.41548
+      ],
+      [
+        "Birthday voucher",
+        0.37507
+      ]
+    ]
+  },
+  {
+    "query": "Can I change the primary member on our family plan?",
+    "predicted": null,
+    "summary": "",
+    "review": false,
+    "draft": "",
+    "top": [
+      [
+        "Family membership",
+        0.35889
+      ],
+      [
+        "Changing an address",
+        0.20071
+      ],
+      [
+        "Birthday voucher",
+        0.17695
+      ]
+    ]
+  }
+]

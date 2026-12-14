@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrailDesk · Support knowledge base</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#search"><svg viewBox="0 0 42 38" width="40" height="38" aria-hidden="true"><circle cx="31" cy="8" r="6" fill="#ef8343"/><path d="M1 33 17 3l8 15 4-6 12 21H29l-3-6h5l-2-4-5 8-7-14-5 10h6l3 6Z" fill="currentColor"/></svg>TrailDesk</a>
+<nav><button data-page="search" class="active"><i data-icon="search"></i>Search</button><button data-page="library"><i data-icon="book"></i>Library <span id="count"></span></button><button data-page="evaluation"><i data-icon="chart"></i>Evaluation</button></nav>
+<button class="primary" id="upload"><i data-icon="upload"></i> Add document</button>
+</div></header>
+<main class="wrap">
+<div id="notice" role="alert" hidden></div>
+<section id="search">
+<div class="hero">
+<div class="eyebrow"><span class="dot"></span>Support knowledge base</div>
+<h1>Ask the field guide.</h1>
+<form id="ask"><i data-icon="search"></i><input id="query" aria-label="Ask about a policy" autocomplete="off" required minlength="2" maxlength="360" placeholder="Ask a question about your documents…" value="Can I return a wet tent?"><button class="primary" id="submit" aria-label="Search documents">Search<i data-icon="arrow"></i></button></form>
+<div class="examples"><span>Try</span><button data-q="My parcel says delivered but I can’t find it.">Missing parcel</button><button data-q="How early should I cancel a rental for a full refund?">Rental cancellation</button><button data-q="Can I swap hiking boots after wearing them outside?">Boot exchange</button></div>
+</div>
+<div class="strip"><h2>Search results</h2><div class="options"><label class="filter">Context<select id="topk" aria-label="Context passages">
+<option value="auto">Auto</option><option value="1">Top 1</option><option value="2">Top 2</option><option value="3">Top 3</option></select></label><div class="filter"><i data-icon="layers"></i><select id="scope" aria-label="Search scope"><option>All documents</option></select></div></div></div>
+<div id="results" aria-live="polite"></div>
+</section>
+<section id="library" hidden><div class="heading"><div class="eyebrow">Workspace</div><h1>Document library</h1><p>Search a single document or the entire collection. Uploads stay in memory until removed or the server stops.</p></div><div id="docs"></div></section>
+<section id="evaluation" hidden><div class="heading"><div class="eyebrow">Demo benchmark</div><h1>How did it perform?</h1><p>The baseline benchmark covers 24 sections in six fictional handbooks. A separate test uses new questions about the same policies. Uploaded files are excluded.</p></div><div id="stats"></div></section>
+<footer><span><i data-icon="cpu"></i> Local CPU · MiniLM + FLAN-T5</span><span>TrailDesk &nbsp; / &nbsp; Hackathon #2</span></footer>
+</main>
+<dialog id="modal">
+<button id="close" aria-label="Close"><i data-icon="close"></i></button>
+<h2>Add a document</h2><p>Choose an English document with selectable text. The file stays on this computer for the current session.</p>
+<label id="drop"><i data-icon="upload"></i><b>Drop a file here or browse</b><small>PDF, DOCX or TXT · up to 5 MB</small><input id="file" type="file" accept=".pdf,.txt,.docx" aria-label="Choose document"></label>
+<div id="status" role="status"></div>
+</dialog>
+</body></html>

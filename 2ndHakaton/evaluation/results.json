@@ -1,0 +1,452 @@
+{
+  "metrics": {
+    "queries": 24,
+    "passages": 24,
+    "index_ms": 41,
+    "median_ms": 15.0,
+    "answered": 24,
+    "precision@1": 1.0,
+    "recall@1": 1,
+    "precision@3": 0.3333,
+    "recall@3": 1,
+    "summary_rougeL": 0.533,
+    "summary_bleu": 23.81,
+    "draft_rougeL": 0.2069,
+    "draft_bleu": 4.48,
+    "conditional_ppl": 7.15
+  },
+  "rows": [
+    {
+      "query": "Is it okay to mail a damp tent back?",
+      "gold": "Wet tents",
+      "reference": "Dry the tent completely before shipping it back for inspection.",
+      "retrieved": [
+        "Wet tents",
+        "Broken tent poles",
+        "Standard returns"
+      ],
+      "cosine": 0.623,
+      "ms": 18,
+      "summary": "Do not pack or ship a wet tent. Air-dry the tent completely before sending it back for inspection.",
+      "draft": "No",
+      "nll": [
+        14.471868478140848,
+        12
+      ]
+    },
+    {
+      "query": "How long do I have to send back unused gear?",
+      "gold": "Standard returns",
+      "reference": "Unused gear can be returned within 30 days of delivery with the order number and original tags.",
+      "retrieved": [
+        "Standard returns",
+        "Rental cancellations",
+        "Late rental returns"
+      ],
+      "cosine": 0.7518,
+      "ms": 14,
+      "summary": "Customers may return unused gear within 30 days of delivery. Include the order number and keep the original tags attached.",
+      "draft": "30 days",
+      "nll": [
+        39.95472519995854,
+        20
+      ]
+    },
+    {
+      "query": "Can I swap hiking boots after wearing them outside?",
+      "gold": "Boot exchanges",
+      "reference": "Boots worn outdoors cannot be exchanged for another size.",
+      "retrieved": [
+        "Boot exchanges",
+        "Backpack zippers",
+        "Rental cancellations"
+      ],
+      "cosine": 0.7383,
+      "ms": 13,
+      "summary": "Hiking boots worn only indoors can be exchanged for another size within 14 days of delivery. Boots worn on an outdoor trail are ineligible for a size exchange.",
+      "draft": "yes",
+      "nll": [
+        25.523028875430995,
+        13
+      ]
+    },
+    {
+      "query": "Will my friend find out if I return their gift?",
+      "gold": "Gift returns",
+      "reference": "The original buyer is not notified of a gift return.",
+      "retrieved": [
+        "Gift returns",
+        "Standard returns",
+        "Refund timing"
+      ],
+      "cosine": 0.6424,
+      "ms": 44,
+      "summary": "The original buyer will not be notified. Credit is issued by email after inspection.",
+      "draft": "The original buyer will not be notified. Credit is issued by email after inspection.",
+      "nll": [
+        27.460672335975367,
+        14
+      ]
+    },
+    {
+      "query": "My package is marked delivered but it isn't here. What should I do?",
+      "gold": "Missing parcels",
+      "reference": "Check with neighbors and reception, then wait 24 hours before reporting the missing parcel.",
+      "retrieved": [
+        "Missing parcels",
+        "Changing an address",
+        "Standard returns"
+      ],
+      "cosine": 0.5493,
+      "ms": 93,
+      "summary": "If tracking says delivered but the parcel is missing, check with neighbors and the building reception. Wait 24 hours after the delivery scan before opening a missing parcel case.",
+      "draft": "Check with neighbors and the building reception. Wait 24 hours after the delivery scan before opening a missing parcel case. Provide the order number when reporting the loss.",
+      "nll": [
+        28.76329202313331,
+        17
+      ]
+    },
+    {
+      "query": "Can I change where my package is going?",
+      "gold": "Changing an address",
+      "reference": "Edit the shipping address before the warehouse prints a label. After that contact the carrier.",
+      "retrieved": [
+        "Changing an address",
+        "Boot exchanges",
+        "Split shipments"
+      ],
+      "cosine": 0.4338,
+      "ms": 15,
+      "summary": "A shipping address can be edited until the warehouse prints the shipping label. After that, contact the carrier to request a redirect.",
+      "draft": "No",
+      "nll": [
+        43.57518926473236,
+        19
+      ]
+    },
+    {
+      "query": "What is the cutoff time for express orders?",
+      "gold": "Express delivery",
+      "reference": "Place express orders before noon on a weekday for same day shipping.",
+      "retrieved": [
+        "Express delivery",
+        "Missing parcels",
+        "Standard returns"
+      ],
+      "cosine": 0.5758,
+      "ms": 12,
+      "summary": "Express orders placed before noon on a weekday ship the same day. Later orders leave on the next business day.",
+      "draft": "Monday",
+      "nll": [
+        51.561032486781045,
+        16
+      ]
+    },
+    {
+      "query": "Do I pay shipping twice if items arrive separately?",
+      "gold": "Split shipments",
+      "reference": "Customers pay only one shipping fee for a split shipment.",
+      "retrieved": [
+        "Split shipments",
+        "Duplicate charges",
+        "Discount codes"
+      ],
+      "cosine": 0.6692,
+      "ms": 11,
+      "summary": "Each box has a separate tracking link. Customers pay the shipping fee only once.",
+      "draft": "No",
+      "nll": [
+        31.773216756585747,
+        13
+      ]
+    },
+    {
+      "query": "A tent pole snapped. What evidence do you need?",
+      "gold": "Broken tent poles",
+      "reference": "Send a photo of the break and the model number to the repair desk.",
+      "retrieved": [
+        "Broken tent poles",
+        "Wet tents",
+        "Backpack zippers"
+      ],
+      "cosine": 0.6506,
+      "ms": 26,
+      "summary": "For a snapped tent pole, send a photo of the break and the tent model number to the repair desk. A replacement pole section can be shipped separately.",
+      "draft": "Attach the tent to the repair desk.",
+      "nll": [
+        14.805491977632531,
+        17
+      ]
+    },
+    {
+      "query": "Is a faulty zipper on my pack covered?",
+      "gold": "Backpack zippers",
+      "reference": "Backpack zippers with manufacturing faults are repaired free for two years. Overpacking damage is excluded.",
+      "retrieved": [
+        "Backpack zippers",
+        "Wet tents",
+        "Sleeping pad leaks"
+      ],
+      "cosine": 0.6659,
+      "ms": 19,
+      "summary": "A backpack zipper with a manufacturing fault is repaired free of charge for two years from purchase. Damage caused by overpacking is excluded.",
+      "draft": "unanswerable",
+      "nll": [
+        44.64443760371689,
+        23
+      ]
+    },
+    {
+      "query": "My sleeping mat has a hole. Can I get a patch?",
+      "gold": "Sleeping pad leaks",
+      "reference": "Photograph the puncture and request a free first patch kit using the repair form.",
+      "retrieved": [
+        "Sleeping pad leaks",
+        "Broken tent poles",
+        "Wet tents"
+      ],
+      "cosine": 0.5657,
+      "ms": 14,
+      "summary": "Request a patch kit through the repair form. The first patch kit is free for each sleeping pad.",
+      "draft": "Yes.",
+      "nll": [
+        53.97320547432468,
+        18
+      ]
+    },
+    {
+      "query": "How long will the workshop keep my gear?",
+      "gold": "Repair turnaround",
+      "reference": "Repairs usually take 10 business days after the workshop receives the item.",
+      "retrieved": [
+        "Repair turnaround",
+        "Standard returns",
+        "Rental cancellations"
+      ],
+      "cosine": 0.5267,
+      "ms": 19,
+      "summary": "Workshop repairs usually take 10 business days after the item arrives. The technician must obtain approval before charging for extra work.",
+      "draft": "30 days",
+      "nll": [
+        37.03879687080797,
+        16
+      ]
+    },
+    {
+      "query": "How early do I need to cancel a rental for all my money back?",
+      "gold": "Rental cancellations",
+      "reference": "Cancel at least 48 hours before pickup for a full rental refund.",
+      "retrieved": [
+        "Rental cancellations",
+        "Late rental returns",
+        "Rental deposits"
+      ],
+      "cosine": 0.6753,
+      "ms": 18,
+      "summary": "Cancel a gear rental at least 48 hours before pickup for a full refund. Later cancellations receive half the rental fee as store credit.",
+      "draft": "48 hours",
+      "nll": [
+        30.86235444853342,
+        16
+      ]
+    },
+    {
+      "query": "What happens if I bring rented equipment back late?",
+      "gold": "Late rental returns",
+      "reference": "An extra day of rental is charged for every overdue day after the 6 pm deadline.",
+      "retrieved": [
+        "Late rental returns",
+        "Rental cancellations",
+        "Rental collection"
+      ],
+      "cosine": 0.6966,
+      "ms": 39,
+      "summary": "Rental equipment is due by 6 pm on the last booked day. A late return costs one extra day of rental per overdue day.",
+      "draft": "I will be charged one extra day of rental per overdue day.",
+      "nll": [
+        40.22822379312233,
+        20
+      ]
+    },
+    {
+      "query": "How much money is held on my card when I rent gear?",
+      "gold": "Rental deposits",
+      "reference": "A $100 deposit is held until the equipment passes inspection.",
+      "retrieved": [
+        "Rental deposits",
+        "Birthday voucher",
+        "Rental cancellations"
+      ],
+      "cosine": 0.6919,
+      "ms": 14,
+      "summary": "A deposit of $100 is held on the payment card when collecting rented gear. The hold is released after the equipment passes inspection.",
+      "draft": "$100",
+      "nll": [
+        21.47584686357715,
+        12
+      ]
+    },
+    {
+      "query": "What documents should I bring to pick up my rental?",
+      "gold": "Rental collection",
+      "reference": "Bring a photo ID and reservation email to collect rental gear.",
+      "retrieved": [
+        "Rental collection",
+        "Rental deposits",
+        "Late rental returns"
+      ],
+      "cosine": 0.5304,
+      "ms": 21,
+      "summary": "Bring a photo ID and the reservation email to collect rental equipment. Check the kit with a staff member before leaving.",
+      "draft": "Photo ID and reservation email",
+      "nll": [
+        15.703802245983558,
+        14
+      ]
+    },
+    {
+      "query": "When will my money arrive after the return is approved?",
+      "gold": "Refund timing",
+      "reference": "Refunds reach the original payment method in 5 to 7 business days after inspection.",
+      "retrieved": [
+        "Refund timing",
+        "Standard returns",
+        "Gift returns"
+      ],
+      "cosine": 0.6172,
+      "ms": 21,
+      "summary": "After a return passes inspection, refunds reach the original payment method in 5 to 7 business days. The customer receives a confirmation email when the refund is issued.",
+      "draft": "5 to 7 business days",
+      "nll": [
+        28.082590561527184,
+        18
+      ]
+    },
+    {
+      "query": "Can I stack two promo codes?",
+      "gold": "Discount codes",
+      "reference": "Only one discount code can be used per order.",
+      "retrieved": [
+        "Discount codes",
+        "Birthday voucher",
+        "Split shipments"
+      ],
+      "cosine": 0.6826,
+      "ms": 11,
+      "summary": "Only one promotional code may be used per order. A discount code can be combined with a gift card.",
+      "draft": "No",
+      "nll": [
+        21.040075110600622,
+        11
+      ]
+    },
+    {
+      "query": "My credit card was billed twice. What do I send?",
+      "gold": "Duplicate charges",
+      "reference": "If both charges settle, share the transaction dates and order number with support.",
+      "retrieved": [
+        "Duplicate charges",
+        "Split shipments",
+        "Missing parcels"
+      ],
+      "cosine": 0.62,
+      "ms": 47,
+      "summary": "If both charges settle, send support the two transaction dates and the order number. Never request a full card number.",
+      "draft": "Support the two transaction dates and the order number. Never request a full card number.",
+      "nll": [
+        34.54865435721681,
+        16
+      ]
+    },
+    {
+      "query": "Where can I download an invoice for my company?",
+      "gold": "Business invoices",
+      "reference": "Download the company invoice from order history after dispatch.",
+      "retrieved": [
+        "Business invoices",
+        "Rental collection",
+        "Missing parcels"
+      ],
+      "cosine": 0.6957,
+      "ms": 15,
+      "summary": "Download the invoice from the order history after dispatch. Support can resend an existing invoice by email.",
+      "draft": "Customer Support",
+      "nll": [
+        24.86904418236445,
+        11
+      ]
+    },
+    {
+      "query": "Do delivery fees earn rewards?",
+      "gold": "Reward points",
+      "reference": "Delivery charges and rental fees earn no points.",
+      "retrieved": [
+        "Reward points",
+        "Birthday voucher",
+        "Gift returns"
+      ],
+      "cosine": 0.4663,
+      "ms": 15,
+      "summary": "Trail Club members earn one point for every dollar spent on gear. Rental fees and delivery charges earn no points.",
+      "draft": "no",
+      "nll": [
+        24.35923821864434,
+        10
+      ]
+    },
+    {
+      "query": "How long do loyalty points last?",
+      "gold": "Points expiry",
+      "reference": "Loyalty points expire 12 months after they are earned.",
+      "retrieved": [
+        "Points expiry",
+        "Reward points",
+        "Birthday voucher"
+      ],
+      "cosine": 0.7362,
+      "ms": 14,
+      "summary": "Unused loyalty points expire 12 months after the date they were earned. An email reminder goes out 30 days before expiry.",
+      "draft": "12 months",
+      "nll": [
+        20.671274179831165,
+        15
+      ]
+    },
+    {
+      "query": "How much is the birthday coupon worth?",
+      "gold": "Birthday voucher",
+      "reference": "Members get a $15 birthday voucher valid until the end of their birthday month.",
+      "retrieved": [
+        "Birthday voucher",
+        "Discount codes",
+        "Rental deposits"
+      ],
+      "cosine": 0.6014,
+      "ms": 14,
+      "summary": "Members receive a $15 birthday voucher by email on the first day of their birthday month. The voucher expires at the end of that month.",
+      "draft": "$15",
+      "nll": [
+        42.474676921136286,
+        17
+      ]
+    },
+    {
+      "query": "How many relatives can share one club account?",
+      "gold": "Family membership",
+      "reference": "Up to four people can share a family membership.",
+      "retrieved": [
+        "Family membership",
+        "Birthday voucher",
+        "Reward points"
+      ],
+      "cosine": 0.6988,
+      "ms": 11,
+      "summary": "Up to four people can share a family membership. The primary member invites others by email from the account settings.",
+      "draft": "4",
+      "nll": [
+        9.885804503425732,
+        12
+      ]
+    }
+  ]
+}

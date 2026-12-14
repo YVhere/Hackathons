@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300">
+<defs>
+<linearGradient id="fade"><stop stop-color="#f2f0df"/><stop offset=".37" stop-color="#f2f0df" stop-opacity="0"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d4e6dc"/><stop offset=".6" stop-color="#ffe5b8"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#b4d4bd"/><stop offset="1" stop-color="#52988e"/></linearGradient>
+<filter id="grain"><feTurbulence baseFrequency=".57" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="pine" d="M0 0 4 23 2 22 8 37 4 35 11 49 6 47 14 64 8 62 16 79 9 75 19 90 2 86 2 100 -2 100 -2 87 -18 92 -11 78 -16 80 -8 61 -13 65 -6 46 -10 49 -4 33 -8 37 -2 21 -4 23Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H820V300H0z"/>
+<circle cx="529" cy="92" r="59" fill="#f7a15c"/>
+<path fill="#fff6d7" d="M270 66h241l-92-5-17-5-45 4-12-3zM504 97h180l-78-9-32 5zM581 39h128l-28-3-29-7-20 5z"/>
+<path fill="none" stroke="#254f47" stroke-width="1.7" d="M407 42q7-4 13 3 4-7 12-7m-45 16q5-3 9 2 3-5 8-5m36-25q6-3 10 3 2-6 8-6"/>
+<path fill="#a4bfb0" d="M0 184 180 98 228 114 276 92 293 94 329 69 358 96 385 89 456 140 540 100 596 135 671 57 720 82 761 41 820 86V241H0Z"/>
+<path fill="#719f95" d="M0 212 218 139 258 154 331 116 359 122 409 82 434 110 454 113 516 154 579 109 630 83 676 28 713 69 728 65 775 112 820 96V207H0Z"/>
+<path fill="#3f7b76" d="M322 182 407 84 399 112 407 108 383 151 420 126 460 165 522 178 619 106 676 28 658 80 678 67 664 101 690 84 673 131 730 92 820 158V207H270Z"/>
+<path fill="#fcf3d7" d="m561 129 68-47 47-54 37 41 15-4 41 42-39-26-9 9-33-24-8 12-8-24-24 39 3-14-30 32 5-15zM333 138l27-16 49-40 25 28 20 3 23 20-35-13-9 5-19-19-3 10-5-16-23 24 4-11z"/>
+<path fill="#326d64" d="M0 118 241 106 289 130 353 141 426 172 503 184 612 145 688 136 751 107 820 120V221H0Z"/>
+<path fill="url(#water)" d="M0 196H820V300H0z"/>
+
+<path fill="#dbe5c2" d="M710 280h8l-6 1.5z"/>
+<path fill="#dbe5c2" d="M327 270h59l-44 1.5z"/>
+<path fill="#dbe5c2" d="M584 225h49l-37 1.5z"/>
+<path fill="#dbe5c2" d="M556 248h16l-12 1.5z"/>
+<path fill="#ffe6b4" d="M479 232h58l-44 1.5z"/>
+<path fill="#dbe5c2" d="M727 280h45l-34 1.5z"/>
+<path fill="#ffe6b4" d="M485 222h7l-5 1.5z"/>
+<path fill="#dbe5c2" d="M302 239h28l-21 1.5z"/>
+<path fill="#dbe5c2" d="M457 275h43l-33 1.5z"/>
+<path fill="#ffe6b4" d="M536 219h6l-4 1.5z"/>
+<path fill="#dbe5c2" d="M433 211h42l-32 1.5z"/>
+<path fill="#dbe5c2" d="M728 256h18l-13 1.5z"/>
+<path fill="#dbe5c2" d="M682 267h59l-44 1.5z"/>
+<path fill="#dbe5c2" d="M688 264h63l-47 1.5z"/>
+<path fill="#dbe5c2" d="M445 282h76l-57 1.5z"/>
+<path fill="#dbe5c2" d="M361 263h58l-43 1.5z"/>
+<path fill="#ffe6b4" d="M493 244h41l-31 1.5z"/>
+<path fill="#dbe5c2" d="M696 242h66l-50 1.5z"/>
+<path fill="#dbe5c2" d="M445 274h71l-54 1.5z"/>
+<path fill="#ffe6b4" d="M492 247h73l-55 1.5z"/>
+<path fill="#dbe5c2" d="M608 240h21l-15 1.5z"/>
+<path fill="#dbe5c2" d="M433 258h16l-12 1.5z"/>
+<path fill="#dbe5c2" d="M689 222h72l-54 1.5z"/>
+<path fill="#dbe5c2" d="M426 280h57l-43 1.5z"/>
+<path fill="#ffe6b4" d="M511 243h53l-40 1.5z"/>
+<path fill="#dbe5c2" d="M548 226h20l-15 1.5z"/>
+<path fill="#ffe6b4" d="M515 278h51l-38 1.5z"/>
+<path fill="#dbe5c2" d="M323 269h58l-44 1.5z"/>
+<path fill="#dbe5c2" d="M688 215h60l-45 1.5z"/>
+<path fill="#dbe5c2" d="M316 254h24l-18 1.5z"/>
+<path fill="#dbe5c2" d="M389 273h12l-9 1.5z"/>
+<path fill="#ffe6b4" d="M519 272h22l-17 1.5z"/>
+<path fill="#dbe5c2" d="M382 274h36l-27 1.5z"/>
+<path fill="#dbe5c2" d="M605 202h31l-23 1.5z"/>
+<path fill="#dbe5c2" d="M365 256h10l-8 1.5z"/>
+<path fill="#dbe5c2" d="M709 201h59l-44 1.5z"/>
+<path fill="#dbe5c2" d="M299 221h65l-49 1.5z"/>
+<path fill="#dbe5c2" d="M359 215h56l-42 1.5z"/>
+<path fill="#dbe5c2" d="M459 203h78l-59 1.5z"/>
+<path fill="#dbe5c2" d="M356 202h30l-22 1.5z"/>
+<path fill="#dbe5c2" d="M560 262h12l-9 1.5z"/>
+<path fill="#dbe5c2" d="M438 202h38l-28 1.5z"/>
+<path fill="#dbe5c2" d="M626 262h72l-54 1.5z"/>
+<path fill="#dbe5c2" d="M622 272h57l-43 1.5z"/>
+<path fill="#ffe6b4" d="M498 218h54l-40 1.5z"/>
+<path fill="#dbe5c2" d="M429 208h38l-28 1.5z"/>
+<path fill="#dbe5c2" d="M674 210h48l-36 1.5z"/>
+<path fill="#dbe5c2" d="M463 243h15l-11 1.5z"/>
+<path fill="#dbe5c2" d="M711 221h49l-37 1.5z"/>
+<path fill="#ffe6b4" d="M474 201h46l-34 1.5z"/>
+<path fill="#dbe5c2" d="M352 204h7l-5 1.5z"/>
+<path fill="#dbe5c2" d="M361 207h52l-39 1.5z"/>
+<path fill="#ffe6b4" d="M513 283h74l-56 1.5z"/>
+<path fill="#dbe5c2" d="M727 219h37l-28 1.5z"/>
+<path fill="#dbe5c2" d="M400 249h51l-38 1.5z"/>
+<path fill="#dbe5c2" d="M641 259h23l-17 1.5z"/>
+<path fill="#ffe6b4" d="M476 244h4l-3 1.5z"/>
+<path fill="#dbe5c2" d="M306 234h12l-9 1.5z"/>
+<path fill="#dbe5c2" d="M608 219h11l-9 1.5z"/>
+<path fill="#dbe5c2" d="M370 219h20l-15 1.5z"/>
+<path fill="#ffe6b4" d="M519 238h27l-20 1.5z"/>
+<path fill="#dbe5c2" d="M572 217h72l-54 1.5z"/>
+<path fill="#dbe5c2" d="M713 261h37l-27 1.5z"/>
+<path fill="#ffe6b4" d="M515 248h8l-6 1.5z"/>
+<path fill="#ffe6b4" d="M474 244h18l-13 1.5z"/>
+<path fill="#dbe5c2" d="M331 267h31l-24 1.5z"/>
+<path fill="#ffe6b4" d="M518 277h50l-37 1.5z"/>
+<path fill="#dbe5c2" d="M417 283h32l-24 1.5z"/>
+<path fill="#245c53" d="M0 151 263 155 435 192 492 206H0Z"/>
+<use href="#pine" transform="translate(224.8 98.1) scale(0.67)" fill="#245c53"/>
+<use href="#pine" transform="translate(245.5 130.1) scale(0.38)" fill="#245c53"/>
+<use href="#pine" transform="translate(431.8 173.2) scale(0.17)" fill="#245c53"/>
+<use href="#pine" transform="translate(224.0 114.2) scale(0.51)" fill="#245c53"/>
+<use href="#pine" transform="translate(323.5 142.8) scale(0.35)" fill="#245c53"/>
+<use href="#pine" transform="translate(272.5 120.9) scale(0.50)" fill="#245c53"/>
+<use href="#pine" transform="translate(238.6 129.7) scale(0.37)" fill="#245c53"/>
+<use href="#pine" transform="translate(314.0 118.5) scale(0.58)" fill="#245c53"/>
+<use href="#pine" transform="translate(239.3 98.7) scale(0.68)" fill="#245c53"/>
+<use href="#pine" transform="translate(268.5 120.6) scale(0.50)" fill="#245c53"/>
+<use href="#pine" transform="translate(318.7 142.3) scale(0.34)" fill="#245c53"/>
+<use href="#pine" transform="translate(409.9 171.8) scale(0.16)" fill="#245c53"/>
+<use href="#pine" transform="translate(250.7 143.2) scale(0.25)" fill="#245c53"/>
+<use href="#pine" transform="translate(240.3 92.9) scale(0.75)" fill="#245c53"/>
+<use href="#pine" transform="translate(381.5 146.3) scale(0.38)" fill="#245c53"/>
+<use href="#pine" transform="translate(394.5 177.5) scale(0.08)" fill="#245c53"/>
+<use href="#pine" transform="translate(386.1 153.7) scale(0.31)" fill="#245c53"/>
+<use href="#pine" transform="translate(402.3 167.0) scale(0.20)" fill="#245c53"/>
+<use href="#pine" transform="translate(310.1 140.0) scale(0.36)" fill="#245c53"/>
+<use href="#pine" transform="translate(421.3 177.7) scale(0.11)" fill="#245c53"/>
+<use href="#pine" transform="translate(352.6 152.2) scale(0.29)" fill="#245c53"/>
+<use href="#pine" transform="translate(460.6 182.0) scale(0.12)" fill="#245c53"/>
+<use href="#pine" transform="translate(454.9 179.4) scale(0.14)" fill="#245c53"/>
+<use href="#pine" transform="translate(294.8 147.1) scale(0.27)" fill="#245c53"/>
+<use href="#pine" transform="translate(343.2 158.0) scale(0.22)" fill="#245c53"/>
+<use href="#pine" transform="translate(327.8 135.6) scale(0.42)" fill="#245c53"/>
+<use href="#pine" transform="translate(451.5 181.3) scale(0.11)" fill="#245c53"/>
+<use href="#pine" transform="translate(426.1 182.3) scale(0.07)" fill="#245c53"/>
+<use href="#pine" transform="translate(309.7 113.6) scale(0.62)" fill="#245c53"/>
+<use href="#pine" transform="translate(256.9 126.3) scale(0.43)" fill="#245c53"/>
+<use href="#pine" transform="translate(236.8 142.5) scale(0.24)" fill="#245c53"/>
+<use href="#pine" transform="translate(445.7 173.5) scale(0.19)" fill="#245c53"/>
+<use href="#pine" transform="translate(383.3 172.2) scale(0.12)" fill="#245c53"/>
+<use href="#pine" transform="translate(294.7 147.1) scale(0.27)" fill="#245c53"/>
+<use href="#pine" transform="translate(389.0 157.6) scale(0.28)" fill="#245c53"/>
+<use href="#pine" transform="translate(330.6 143.3) scale(0.35)" fill="#245c53"/>
+<use href="#pine" transform="translate(248.2 115.8) scale(0.52)" fill="#245c53"/>
+<use href="#pine" transform="translate(459.4 182.1) scale(0.12)" fill="#245c53"/>
+<use href="#pine" transform="translate(244.2 116.1) scale(0.52)" fill="#245c53"/>
+<use href="#pine" transform="translate(400.3 172.6) scale(0.14)" fill="#245c53"/>
+<use href="#pine" transform="translate(445.5 181.1) scale(0.11)" fill="#245c53"/>
+<use href="#pine" transform="translate(397.2 167.9) scale(0.18)" fill="#245c53"/>
+<use href="#pine" transform="translate(470.8 186.2) scale(0.09)" fill="#245c53"/>
+<use href="#pine" transform="translate(364.5 167.4) scale(0.15)" fill="#245c53"/>
+<use href="#pine" transform="translate(331.2 164.9) scale(0.13)" fill="#245c53"/>
+<use href="#pine" transform="translate(370.0 144.0) scale(0.39)" fill="#245c53"/>
+<use href="#pine" transform="translate(265.5 123.3) scale(0.47)" fill="#245c53"/>
+<use href="#pine" transform="translate(341.6 151.7) scale(0.28)" fill="#245c53"/>
+<use href="#pine" transform="translate(399.0 154.5) scale(0.32)" fill="#245c53"/>
+<use href="#pine" transform="translate(397.8 166.3) scale(0.20)" fill="#245c53"/>
+<use href="#pine" transform="translate(462.4 187.7) scale(0.06)" fill="#245c53"/>
+<use href="#pine" transform="translate(407.9 164.9) scale(0.23)" fill="#245c53"/>
+<use href="#pine" transform="translate(411.9 161.9) scale(0.26)" fill="#245c53"/>
+<use href="#pine" transform="translate(276.7 120.5) scale(0.51)" fill="#245c53"/>
+<use href="#pine" transform="translate(321.5 133.9) scale(0.43)" fill="#245c53"/>
+<use href="#pine" transform="translate(466.3 185.8) scale(0.09)" fill="#245c53"/>
+<use href="#pine" transform="translate(222.9 113.0) scale(0.52)" fill="#245c53"/>
+<use href="#pine" transform="translate(399.3 156.0) scale(0.30)" fill="#245c53"/>
+<use href="#pine" transform="translate(383.8 151.6) scale(0.33)" fill="#245c53"/>
+<use href="#pine" transform="translate(224.3 79.9) scale(0.86)" fill="#245c53"/>
+<use href="#pine" transform="translate(403.8 164.8) scale(0.22)" fill="#245c53"/>
+<use href="#pine" transform="translate(448.1 176.0) scale(0.16)" fill="#245c53"/>
+<use href="#pine" transform="translate(245.3 97.1) scale(0.71)" fill="#245c53"/>
+<use href="#pine" transform="translate(413.3 177.2) scale(0.11)" fill="#245c53"/>
+<use href="#pine" transform="translate(407.5 166.5) scale(0.21)" fill="#245c53"/>
+<use href="#pine" transform="translate(268.3 106.8) scale(0.64)" fill="#245c53"/>
+<use href="#pine" transform="translate(254.7 113.5) scale(0.56)" fill="#245c53"/>
+<use href="#pine" transform="translate(329.5 154.8) scale(0.23)" fill="#245c53"/>
+<use href="#pine" transform="translate(362.7 155.6) scale(0.26)" fill="#245c53"/>
+<use href="#pine" transform="translate(271.7 98.7) scale(0.72)" fill="#245c53"/>
+<use href="#pine" transform="translate(238.4 148.3) scale(0.19)" fill="#245c53"/>
+<use href="#pine" transform="translate(342.3 134.4) scale(0.45)" fill="#245c53"/>
+<use href="#pine" transform="translate(385.9 154.3) scale(0.31)" fill="#245c53"/>
+<use href="#pine" transform="translate(342.2 141.0) scale(0.39)" fill="#245c53"/>
+<use href="#pine" transform="translate(304.4 147.8) scale(0.27)" fill="#245c53"/>
+<use href="#pine" transform="translate(346.7 168.0) scale(0.12)" fill="#245c53"/>
+<use href="#pine" transform="translate(240.1 99.1) scale(0.68)" fill="#245c53"/>
+<use href="#pine" transform="translate(263.8 108.3) scale(0.62)" fill="#245c53"/>
+<use href="#pine" transform="translate(417.7 173.9) scale(0.15)" fill="#245c53"/>
+<use href="#pine" transform="translate(390.1 154.9) scale(0.30)" fill="#245c53"/>
+<use href="#pine" transform="translate(437.7 184.2) scale(0.07)" fill="#245c53"/>
+<use href="#pine" transform="translate(261.0 129.6) scale(0.40)" fill="#245c53"/>
+<use href="#pine" transform="translate(337.1 155.0) scale(0.24)" fill="#245c53"/>
+<use href="#pine" transform="translate(222.6 106.3) scale(0.59)" fill="#245c53"/>
+<use href="#pine" transform="translate(463.7 187.6) scale(0.07)" fill="#245c53"/>
+<use href="#pine" transform="translate(355.6 156.6) scale(0.25)" fill="#245c53"/>
+<use href="#pine" transform="translate(331.6 128.7) scale(0.50)" fill="#245c53"/>
+<use href="#pine" transform="translate(297.7 126.3) scale(0.48)" fill="#245c53"/>
+<use href="#pine" transform="translate(341.9 146.4) scale(0.33)" fill="#245c53"/>
+<use href="#pine" transform="translate(450.5 187.8) scale(0.05)" fill="#245c53"/>
+<use href="#pine" transform="translate(427.7 178.7) scale(0.11)" fill="#245c53"/>
+<use href="#pine" transform="translate(382.9 151.9) scale(0.33)" fill="#245c53"/>
+<use href="#pine" transform="translate(384.7 164.6) scale(0.20)" fill="#245c53"/>
+<use href="#pine" transform="translate(431.9 183.6) scale(0.07)" fill="#245c53"/>
+<use href="#pine" transform="translate(379.6 163.2) scale(0.21)" fill="#245c53"/>
+<use href="#pine" transform="translate(353.7 138.5) scale(0.43)" fill="#245c53"/>
+<path fill="#194f49" d="M820 113 643 173 535 195 645 202 598 212 820 225Z"/>
+<use href="#pine" transform="translate(762.4 109.3) scale(0.59)" fill="#194f49"/>
+<use href="#pine" transform="translate(622.8 169.5) scale(0.15)" fill="#194f49"/>
+<use href="#pine" transform="translate(665.4 159.0) scale(0.21)" fill="#194f49"/>
+<use href="#pine" transform="translate(614.1 151.7) scale(0.34)" fill="#194f49"/>
+<use href="#pine" transform="translate(566.9 174.2) scale(0.17)" fill="#194f49"/>
+<use href="#pine" transform="translate(643.1 159.9) scale(0.22)" fill="#194f49"/>
+<use href="#pine" transform="translate(625.7 173.5) scale(0.11)" fill="#194f49"/>
+<use href="#pine" transform="translate(665.4 161.6) scale(0.18)" fill="#194f49"/>
+<use href="#pine" transform="translate(661.0 157.7) scale(0.22)" fill="#194f49"/>
+<use href="#pine" transform="translate(790.0 78.8) scale(0.86)" fill="#194f49"/>
+<use href="#pine" transform="translate(661.0 144.1) scale(0.36)" fill="#194f49"/>
+<use href="#pine" transform="translate(799.9 118.6) scale(0.45)" fill="#194f49"/>
+<use href="#pine" transform="translate(563.4 184.2) scale(0.08)" fill="#194f49"/>
+<use href="#pine" transform="translate(589.0 168.4) scale(0.20)" fill="#194f49"/>
+<use href="#pine" transform="translate(641.5 160.6) scale(0.22)" fill="#194f49"/>
+<use href="#pine" transform="translate(761.6 135.0) scale(0.33)" fill="#194f49"/>
+<use href="#pine" transform="translate(765.4 108.0) scale(0.60)" fill="#194f49"/>
+<use href="#pine" transform="translate(649.1 141.6) scale(0.40)" fill="#194f49"/>
+<use href="#pine" transform="translate(632.5 146.3) scale(0.37)" fill="#194f49"/>
+<use href="#pine" transform="translate(798.9 105.9) scale(0.58)" fill="#194f49"/>
+<use href="#pine" transform="translate(731.6 101.8) scale(0.70)" fill="#194f49"/>
+<use href="#pine" transform="translate(746.6 107.3) scale(0.63)" fill="#194f49"/>
+<use href="#pine" transform="translate(782.8 80.8) scale(0.85)" fill="#194f49"/>
+<use href="#pine" transform="translate(749.8 92.2) scale(0.77)" fill="#194f49"/>
+<use href="#pine" transform="translate(618.1 159.6) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(726.1 136.4) scale(0.36)" fill="#194f49"/>
+<use href="#pine" transform="translate(647.6 165.4) scale(0.16)" fill="#194f49"/>
+<use href="#pine" transform="translate(807.9 114.4) scale(0.48)" fill="#194f49"/>
+<use href="#pine" transform="translate(670.8 130.0) scale(0.49)" fill="#194f49"/>
+<use href="#pine" transform="translate(588.1 162.8) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(571.2 185.8) scale(0.05)" fill="#194f49"/>
+<use href="#pine" transform="translate(635.0 162.4) scale(0.21)" fill="#194f49"/>
+<use href="#pine" transform="translate(796.5 78.8) scale(0.85)" fill="#194f49"/>
+<use href="#pine" transform="translate(752.0 124.8) scale(0.44)" fill="#194f49"/>
+<use href="#pine" transform="translate(689.7 152.7) scale(0.24)" fill="#194f49"/>
+<use href="#pine" transform="translate(772.6 121.8) scale(0.45)" fill="#194f49"/>
+<use href="#pine" transform="translate(616.1 159.8) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(577.9 179.1) scale(0.11)" fill="#194f49"/>
+<use href="#pine" transform="translate(799.0 135.9) scale(0.28)" fill="#194f49"/>
+<use href="#pine" transform="translate(575.5 181.8) scale(0.09)" fill="#194f49"/>
+<use href="#pine" transform="translate(606.5 168.7) scale(0.18)" fill="#194f49"/>
+<use href="#pine" transform="translate(606.3 170.8) scale(0.16)" fill="#194f49"/>
+<use href="#pine" transform="translate(605.2 173.7) scale(0.13)" fill="#194f49"/>
+<use href="#pine" transform="translate(709.0 142.8) scale(0.32)" fill="#194f49"/>
+<use href="#pine" transform="translate(641.2 146.6) scale(0.36)" fill="#194f49"/>
+<use href="#pine" transform="translate(552.6 188.0) scale(0.05)" fill="#194f49"/>
+<use href="#pine" transform="translate(777.5 117.7) scale(0.49)" fill="#194f49"/>
+<use href="#pine" transform="translate(757.0 142.5) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(684.1 126.7) scale(0.51)" fill="#194f49"/>
+<use href="#pine" transform="translate(631.3 150.3) scale(0.33)" fill="#194f49"/>
+<use href="#pine" transform="translate(709.0 139.8) scale(0.35)" fill="#194f49"/>
+<use href="#pine" transform="translate(819.2 108.2) scale(0.53)" fill="#194f49"/>
+<use href="#pine" transform="translate(670.0 141.7) scale(0.37)" fill="#194f49"/>
+<use href="#pine" transform="translate(625.3 150.6) scale(0.34)" fill="#194f49"/>
+<use href="#pine" transform="translate(705.3 131.2) scale(0.44)" fill="#194f49"/>
+<use href="#pine" transform="translate(688.5 118.5) scale(0.58)" fill="#194f49"/>
+<use href="#pine" transform="translate(816.8 73.8) scale(0.88)" fill="#194f49"/>
+<use href="#pine" transform="translate(664.6 152.0) scale(0.28)" fill="#194f49"/>
+<use href="#pine" transform="translate(684.6 162.6) scale(0.15)" fill="#194f49"/>
+<use href="#pine" transform="translate(565.9 171.9) scale(0.20)" fill="#194f49"/>
+<use href="#pine" transform="translate(571.5 170.3) scale(0.21)" fill="#194f49"/>
+<use href="#pine" transform="translate(728.7 104.9) scale(0.67)" fill="#194f49"/>
+<use href="#pine" transform="translate(557.0 184.9) scale(0.08)" fill="#194f49"/>
+<use href="#pine" transform="translate(762.4 149.3) scale(0.19)" fill="#194f49"/>
+<use href="#pine" transform="translate(565.2 182.0) scale(0.10)" fill="#194f49"/>
+<use href="#pine" transform="translate(584.3 180.8) scale(0.09)" fill="#194f49"/>
+<use href="#pine" transform="translate(725.9 151.7) scale(0.21)" fill="#194f49"/>
+<use href="#pine" transform="translate(811.9 90.5) scale(0.72)" fill="#194f49"/>
+<use href="#pine" transform="translate(549.2 180.3) scale(0.13)" fill="#194f49"/>
+<use href="#pine" transform="translate(603.8 168.0) scale(0.19)" fill="#194f49"/>
+<use href="#pine" transform="translate(694.2 156.3) scale(0.20)" fill="#194f49"/>
+<use href="#pine" transform="translate(678.1 163.3) scale(0.15)" fill="#194f49"/>
+<use href="#pine" transform="translate(591.9 162.1) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(769.3 113.9) scale(0.53)" fill="#194f49"/>
+<use href="#pine" transform="translate(729.3 106.9) scale(0.65)" fill="#194f49"/>
+<use href="#pine" transform="translate(574.9 176.8) scale(0.14)" fill="#194f49"/>
+<use href="#pine" transform="translate(572.6 184.0) scale(0.07)" fill="#194f49"/>
+<use href="#pine" transform="translate(565.8 184.0) scale(0.08)" fill="#194f49"/>
+<use href="#pine" transform="translate(550.1 187.7) scale(0.06)" fill="#194f49"/>
+<use href="#pine" transform="translate(643.1 150.9) scale(0.31)" fill="#194f49"/>
+<use href="#pine" transform="translate(779.7 84.3) scale(0.82)" fill="#194f49"/>
+<use href="#pine" transform="translate(739.5 124.4) scale(0.46)" fill="#194f49"/>
+<use href="#pine" transform="translate(796.3 131.5) scale(0.32)" fill="#194f49"/>
+<use href="#pine" transform="translate(565.1 174.9) scale(0.17)" fill="#194f49"/>
+<use href="#pine" transform="translate(713.7 148.1) scale(0.26)" fill="#194f49"/>
+<use href="#pine" transform="translate(642.5 162.4) scale(0.20)" fill="#194f49"/>
+<use href="#pine" transform="translate(657.8 153.3) scale(0.27)" fill="#194f49"/>
+<use href="#pine" transform="translate(648.5 142.7) scale(0.39)" fill="#194f49"/>
+<use href="#pine" transform="translate(766.3 112.3) scale(0.55)" fill="#194f49"/>
+<use href="#pine" transform="translate(669.7 155.7) scale(0.23)" fill="#194f49"/>
+<use href="#pine" transform="translate(753.1 90.2) scale(0.79)" fill="#194f49"/>
+<use href="#pine" transform="translate(600.3 163.8) scale(0.24)" fill="#194f49"/>
+<use href="#pine" transform="translate(734.2 117.4) scale(0.54)" fill="#194f49"/>
+<use href="#pine" transform="translate(543.7 186.0) scale(0.08)" fill="#194f49"/>
+<use href="#pine" transform="translate(592.6 177.9) scale(0.11)" fill="#194f49"/>
+<use href="#pine" transform="translate(700.2 130.1) scale(0.45)" fill="#194f49"/>
+<path fill="#123f39" d="M0 168 221 175 316 228 392 260 476 279 521 300H0Z"/>
+<use href="#pine" transform="translate(368.8 201.4) scale(0.47)" fill="#123f39"/>
+<use href="#pine" transform="translate(384.1 226.5) scale(0.29)" fill="#123f39"/>
+<use href="#pine" transform="translate(254.5 93.9) scale(1.04)" fill="#123f39"/>
+<use href="#pine" transform="translate(408.0 234.4) scale(0.31)" fill="#123f39"/>
+<use href="#pine" transform="translate(363.4 232.9) scale(0.13)" fill="#123f39"/>
+<use href="#pine" transform="translate(283.8 181.6) scale(0.29)" fill="#123f39"/>
+<use href="#pine" transform="translate(370.9 212.8) scale(0.36)" fill="#123f39"/>
+<use href="#pine" transform="translate(281.9 102.5) scale(1.08)" fill="#123f39"/>
+<use href="#pine" transform="translate(438.6 262.8) scale(0.16)" fill="#123f39"/>
+<use href="#pine" transform="translate(336.8 201.5) scale(0.33)" fill="#123f39"/>
+<use href="#pine" transform="translate(286.4 118.8) scale(0.93)" fill="#123f39"/>
+<use href="#pine" transform="translate(383.8 234.4) scale(0.20)" fill="#123f39"/>
+<use href="#pine" transform="translate(423.7 255.3) scale(0.17)" fill="#123f39"/>
+<use href="#pine" transform="translate(326.7 185.8) scale(0.44)" fill="#123f39"/>
+<use href="#pine" transform="translate(387.7 230.0) scale(0.27)" fill="#123f39"/>
+<use href="#pine" transform="translate(375.5 235.9) scale(0.15)" fill="#123f39"/>
+<use href="#pine" transform="translate(384.1 234.8) scale(0.20)" fill="#123f39"/>
+<use href="#pine" transform="translate(425.3 264.1) scale(0.09)" fill="#123f39"/>
+<use href="#pine" transform="translate(311.0 164.5) scale(0.58)" fill="#123f39"/>
+<use href="#pine" transform="translate(322.7 174.9) scale(0.53)" fill="#123f39"/>
+<use href="#pine" transform="translate(427.9 266.1) scale(0.08)" fill="#123f39"/>
+<use href="#pine" transform="translate(397.9 229.6) scale(0.31)" fill="#123f39"/>
+<use href="#pine" transform="translate(400.7 240.3) scale(0.22)" fill="#123f39"/>
+<use href="#pine" transform="translate(335.0 196.6) scale(0.37)" fill="#123f39"/>
+<use href="#pine" transform="translate(338.7 205.1) scale(0.30)" fill="#123f39"/>
+<use href="#pine" transform="translate(282.8 147.3) scale(0.63)" fill="#123f39"/>
+<use href="#pine" transform="translate(283.0 148.1) scale(0.62)" fill="#123f39"/>
+<use href="#pine" transform="translate(358.5 215.5) scale(0.28)" fill="#123f39"/>
+<use href="#pine" transform="translate(278.7 132.1) scale(0.77)" fill="#123f39"/>
+<use href="#pine" transform="translate(415.3 257.4) scale(0.11)" fill="#123f39"/>
+<use href="#pine" transform="translate(366.9 203.9) scale(0.44)" fill="#123f39"/>
+<use href="#pine" transform="translate(420.2 249.7) scale(0.21)" fill="#123f39"/>
+<path fill="#133e38" d="M820 214 752 212 704 221 656 227 623 236 562 246 543 258 491 266 484 274 553 284 517 291 485 300H820Z"/>
+<use href="#pine" transform="translate(795.0 3.0) scale(2.61)" fill="#123e37"/>
+<use href="#pine" transform="translate(748.0 71.0) scale(1.79)" fill="#123e37"/>
+<use href="#pine" transform="translate(710.0 131.0) scale(1.24)" fill="#123e37"/>
+<use href="#pine" transform="translate(559.0 199.0) scale(0.61)" fill="#123e37"/>
+<use href="#pine" transform="translate(583.0 168.0) scale(0.85)" fill="#123e37"/>
+<use href="#pine" transform="translate(602.0 199.0) scale(0.49)" fill="#123e37"/>
+<use href="#pine" transform="translate(767.0 106.0) scale(1.37)" fill="#123e37"/>
+<path fill="#6e9070" d="M523 274 585 250 660 244 755 253 702 263 720 267 623 268 594 274Z"/>
+<path fill="#df632b" d="M590 257 630 193 687 199 730 255 665 264Z"/>
+<path fill="#ffa445" d="M630 193 687 199 730 255 665 264Z"/>
+<path fill="#ffbf56" d="M630 193 665 264 590 257Z"/>
+<path fill="#8c4028" d="M630 203 647 262 601 258Z"/>
+<path fill="#283e30" d="M630 210 633 261 601 258Z"/>
+<path fill="#fff0ab" d="M630 193 672 263 665 264Z"/>
+<path fill="#ffd874" d="M642 203 688 208 728 255 720 255 687 212Z"/>
+<path fill="#0e322e" d="M472 300 574 279 590 284 672 279 792 258 820 250V300Z"/>
+<use href="#pine" transform="translate(765.0 252.3) scale(0.55)" fill="#0e322e"/>
+<use href="#pine" transform="translate(809.0 258.7) scale(0.48)" fill="#0e322e"/>
+<use href="#pine" transform="translate(790.0 218.4) scale(0.89)" fill="#0e322e"/>
+<use href="#pine" transform="translate(750.0 252.9) scale(0.54)" fill="#0e322e"/>
+<use href="#pine" transform="translate(533.0 271.2) scale(0.36)" fill="#0e322e"/>
+<use href="#pine" transform="translate(504.0 216.3) scale(0.91)" fill="#0e322e"/>
+<path fill="url(#fade)" d="M0 0H820V300H0z"/><path filter="url(#grain)" opacity=".09" d="M0 0H820V300H0z"/></svg>
