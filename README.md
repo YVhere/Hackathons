@@ -4,7 +4,7 @@
 
 TrailDesk helps a retail support agent find the policy that answers a customer’s question. It searches PDF, DOCX and TXT files locally, quotes the relevant sentences and highlights them in the original passage. The demo includes six fictional handbooks.
 
-[Setup and features](2ndHackathon/README.md) · [Assignment checklist](2ndHackathon/ASSIGNMENT.md) · [Architecture](2ndHackathon/ARCHITECTURE.md) · [Evaluation](2ndHackathon/EVALUATION.md) · [Pitch](2ndHackathon/PITCH.md)
+[Setup and features](2ndHackathon/README.md) · [Architecture](2ndHackathon/ARCHITECTURE.md) · [Evaluation](2ndHackathon/EVALUATION.md)
 
 ### Run TrailDesk on macOS
 

@@ -19,7 +19,7 @@ The new [ranking and extraction rules](ARCHITECTURE.md) use word overlap for clo
 
 ## Testing the revision
 
-The old set is now a regression test. A separate agent wrote [48 questions](evaluation/blind.json), two per section, and [12 questions lacking an answer](evaluation/absent.json) from the fictional handbooks. The revised engine was frozen at 32964f7 before examining these cases. We compared single requests in Auto against the earlier engine at 59ec71d. An independent rerun reproduced the main counts.
+The old set is now a regression test. A new set of [48 questions](evaluation/blind.json), two per section, and [12 questions lacking an answer](evaluation/absent.json) was written separately from the fictional handbooks. The revised engine was frozen at 32964f7 before examining these cases. We compared single requests in Auto against the earlier engine at 59ec71d. An independent rerun reproduced the main counts.
 
 | Answerable questions | First section, before → after | Detail, before → after | Review warnings after |
 | --- | ---: | ---: | ---: |

@@ -40,9 +40,9 @@ Open [TrailDesk on localhost](http://127.0.0.1:8765/). Use Ctrl+C in Terminal to
 3. Ask “How much does a new tent cost?” The demo corpus has no prices for new tents. Only a weakly related passage appears, with a warning and no copy button. “What is the WiFi password?” should return no match.
 4. Choose **Add document** and upload [Winter.txt](examples/Winter.txt). Ask “When do snowshoe rentals start?” The result should say January 15. **Library** lets you remove the file. Choose **My uploads** in the search filter to exclude the demo documents.
 5. Change **Context** to **Top 3** to send all three matches to the generator. **Auto** leaves out weaker passages. The result always cites the first source.
-6. **Evaluation** shows saved benchmark results for the demo corpus. See the [five-minute pitch](PITCH.md) for a timed walkthrough.
+6. **Evaluation** shows saved benchmark results for the demo corpus.
 
-On 48 new synthetic questions, the revised app included the requested phrase in 42 extracts, up from 39. Two of 12 questions without an answer still produced a match without a weak-match warning. Keep a human reviewer in the loop. See the [assignment checklist](ASSIGNMENT.md).
+On 48 new synthetic questions, the revised app included the requested phrase in 42 extracts, up from 39. Two of 12 questions without an answer still produced a match without a weak-match warning. Keep a human reviewer in the loop. See [evaluation](EVALUATION.md).
 
 ## How it works
 
